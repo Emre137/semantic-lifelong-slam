@@ -1,0 +1,357 @@
+{
+  "run_label": "static_map",
+  "mode": "static",
+  "semantic_enabled": true,
+  "sessions": [
+    {
+      "run_label": "static_map",
+      "mode": "static",
+      "semantic_enabled": true,
+      "session_id": 1,
+      "session_name": "Session 1 - Initial Mapping",
+      "duration_s": 151.01,
+      "total_distance_m": 39.341,
+      "task_success_rate_pct": 100.0,
+      "tasks_correct": 2,
+      "tasks_total": 2,
+      "map_accuracy_pct": 98.28,
+      "coverage_pct": 91.38,
+      "localization_rmse_m": 0.1269,
+      "localization_max_err_m": 0.6321,
+      "changes_detected_count": 0,
+      "changes_detected": [],
+      "association_stats": {
+        "total_attempts": 3398,
+        "successful_matches": 3300,
+        "ambiguous_rejections": 0,
+        "low_score_rejections": 98
+      },
+      "scan_matches": 661,
+      "landmark_corrections": 125,
+      "active_loc_triggers": 0,
+      "replan_count": 0,
+      "task_results": [
+        {
+          "task_id": "S1_T1",
+          "task_type": "explore",
+          "target_alias": null,
+          "status": "SUCCESS",
+          "detail": "Explored building (7 semantic objects mapped).",
+          "duration_s": 150.85,
+          "distance_m": 39.34,
+          "replans": 0
+        },
+        {
+          "task_id": "S1_T2",
+          "task_type": "return_home",
+          "target_alias": "Start_Dock",
+          "status": "SUCCESS",
+          "detail": "Return home navigation ended with REACHED.",
+          "duration_s": 0.06,
+          "distance_m": 0.0,
+          "replans": 0
+        }
+      ]
+    },
+    {
+      "run_label": "static_map",
+      "mode": "static",
+      "semantic_enabled": true,
+      "session_id": 2,
+      "session_name": "Session 2 - Same Environment",
+      "duration_s": 55.23,
+      "total_distance_m": 12.735,
+      "task_success_rate_pct": 25.0,
+      "tasks_correct": 1,
+      "tasks_total": 4,
+      "map_accuracy_pct": 98.28,
+      "coverage_pct": 91.38,
+      "localization_rmse_m": 0.0631,
+      "localization_max_err_m": 0.2319,
+      "changes_detected_count": 0,
+      "changes_detected": [],
+      "association_stats": {
+        "total_attempts": 0,
+        "successful_matches": 0,
+        "ambiguous_rejections": 0,
+        "low_score_rejections": 0
+      },
+      "scan_matches": 215,
+      "landmark_corrections": 19,
+      "active_loc_triggers": 0,
+      "replan_count": 0,
+      "task_results": [
+        {
+          "task_id": "S2_T1",
+          "task_type": "goto_semantic",
+          "target_alias": "Shelf_A",
+          "status": "PATH_BLOCKED",
+          "detail": "Target area is inaccessible and unobserved; target NOT marked missing.",
+          "duration_s": 19.84,
+          "distance_m": 4.4,
+          "replans": 0
+        },
+        {
+          "task_id": "S2_T2",
+          "task_type": "goto_semantic",
+          "target_alias": "Service_Station",
+          "status": "SUCCESS",
+          "detail": "Service_Station reached and visually confirmed.",
+          "duration_s": 19.87,
+          "distance_m": 6.28,
+          "replans": 0
+        },
+        {
+          "task_id": "S2_T3",
+          "task_type": "goto_semantic",
+          "target_alias": "Shelf_B",
+          "status": "PATH_BLOCKED",
+          "detail": "Target area is inaccessible and unobserved; target NOT marked missing.",
+          "duration_s": 14.21,
+          "distance_m": 2.05,
+          "replans": 0
+        },
+        {
+          "task_id": "S2_T4",
+          "task_type": "return_home",
+          "target_alias": "Start_Dock",
+          "status": "PATH_BLOCKED",
+          "detail": "Return home navigation ended with BLOCKED.",
+          "duration_s": 1.22,
+          "distance_m": 0.0,
+          "replans": 0
+        }
+      ]
+    },
+    {
+      "run_label": "static_map",
+      "mode": "static",
+      "semantic_enabled": true,
+      "session_id": 3,
+      "session_name": "Session 3 - Blocked Passage",
+      "duration_s": 48.58,
+      "total_distance_m": 13.333,
+      "task_success_rate_pct": 66.7,
+      "tasks_correct": 2,
+      "tasks_total": 3,
+      "map_accuracy_pct": 97.31,
+      "coverage_pct": 91.38,
+      "localization_rmse_m": 0.0801,
+      "localization_max_err_m": 0.172,
+      "changes_detected_count": 0,
+      "changes_detected": [],
+      "association_stats": {
+        "total_attempts": 0,
+        "successful_matches": 0,
+        "ambiguous_rejections": 0,
+        "low_score_rejections": 0
+      },
+      "scan_matches": 189,
+      "landmark_corrections": 33,
+      "active_loc_triggers": 0,
+      "replan_count": 0,
+      "task_results": [
+        {
+          "task_id": "S3_T1",
+          "task_type": "goto_semantic",
+          "target_alias": "Shelf_B",
+          "status": "PATH_BLOCKED",
+          "detail": "Target area is inaccessible and unobserved; target NOT marked missing.",
+          "duration_s": 21.73,
+          "distance_m": 6.57,
+          "replans": 0
+        },
+        {
+          "task_id": "S3_T2",
+          "task_type": "verify_target",
+          "target_alias": "Target_Crate",
+          "status": "PATH_BLOCKED",
+          "detail": "Target area is inaccessible and unobserved; target NOT marked missing.",
+          "duration_s": 23.9,
+          "distance_m": 5.97,
+          "replans": 0
+        },
+        {
+          "task_id": "S3_T3",
+          "task_type": "return_home",
+          "target_alias": "Start_Dock",
+          "status": "SUCCESS",
+          "detail": "Return home navigation ended with REACHED.",
+          "duration_s": 2.85,
+          "distance_m": 0.79,
+          "replans": 0
+        }
+      ]
+    },
+    {
+      "run_label": "static_map",
+      "mode": "static",
+      "semantic_enabled": true,
+      "session_id": 4,
+      "session_name": "Session 4 - Relocated Target",
+      "duration_s": 41.02,
+      "total_distance_m": 12.76,
+      "task_success_rate_pct": 50.0,
+      "tasks_correct": 1,
+      "tasks_total": 2,
+      "map_accuracy_pct": 97.04,
+      "coverage_pct": 91.38,
+      "localization_rmse_m": 0.0946,
+      "localization_max_err_m": 0.2297,
+      "changes_detected_count": 0,
+      "changes_detected": [],
+      "association_stats": {
+        "total_attempts": 0,
+        "successful_matches": 0,
+        "ambiguous_rejections": 0,
+        "low_score_rejections": 0
+      },
+      "scan_matches": 159,
+      "landmark_corrections": 31,
+      "active_loc_triggers": 0,
+      "replan_count": 0,
+      "task_results": [
+        {
+          "task_id": "S4_T1",
+          "task_type": "goto_semantic",
+          "target_alias": "Shelf_C",
+          "status": "PATH_BLOCKED",
+          "detail": "Target area is inaccessible and unobserved; target NOT marked missing.",
+          "duration_s": 22.02,
+          "distance_m": 6.59,
+          "replans": 0
+        },
+        {
+          "task_id": "S4_T2",
+          "task_type": "return_home",
+          "target_alias": "Start_Dock",
+          "status": "SUCCESS",
+          "detail": "Return home navigation ended with REACHED.",
+          "duration_s": 18.91,
+          "distance_m": 6.17,
+          "replans": 0
+        }
+      ]
+    },
+    {
+      "run_label": "static_map",
+      "mode": "static",
+      "semantic_enabled": true,
+      "session_id": 5,
+      "session_name": "Session 5 - Missing Target",
+      "duration_s": 19.87,
+      "total_distance_m": 3.45,
+      "task_success_rate_pct": 100.0,
+      "tasks_correct": 2,
+      "tasks_total": 2,
+      "map_accuracy_pct": 97.05,
+      "coverage_pct": 91.38,
+      "localization_rmse_m": 0.0389,
+      "localization_max_err_m": 0.0663,
+      "changes_detected_count": 0,
+      "changes_detected": [],
+      "association_stats": {
+        "total_attempts": 0,
+        "successful_matches": 0,
+        "ambiguous_rejections": 0,
+        "low_score_rejections": 0
+      },
+      "scan_matches": 95,
+      "landmark_corrections": 16,
+      "active_loc_triggers": 0,
+      "replan_count": 0,
+      "task_results": [
+        {
+          "task_id": "S5_T1",
+          "task_type": "verify_target",
+          "target_alias": "Target_Crate",
+          "status": "TARGET_NOT_FOUND",
+          "detail": "Static Map mode uses stale Session 1 coordinates and cannot relocate target.",
+          "duration_s": 13.79,
+          "distance_m": 1.81,
+          "replans": 0
+        },
+        {
+          "task_id": "S5_T2",
+          "task_type": "return_home",
+          "target_alias": "Start_Dock",
+          "status": "SUCCESS",
+          "detail": "Return home navigation ended with REACHED.",
+          "duration_s": 5.98,
+          "distance_m": 1.64,
+          "replans": 0
+        }
+      ]
+    },
+    {
+      "run_label": "static_map",
+      "mode": "static",
+      "semantic_enabled": true,
+      "session_id": 6,
+      "session_name": "Session 6 - Recurring Environment",
+      "duration_s": 122.78,
+      "total_distance_m": 36.178,
+      "task_success_rate_pct": 50.0,
+      "tasks_correct": 2,
+      "tasks_total": 4,
+      "map_accuracy_pct": 97.86,
+      "coverage_pct": 91.38,
+      "localization_rmse_m": 0.066,
+      "localization_max_err_m": 0.167,
+      "changes_detected_count": 0,
+      "changes_detected": [],
+      "association_stats": {
+        "total_attempts": 0,
+        "successful_matches": 0,
+        "ambiguous_rejections": 0,
+        "low_score_rejections": 0
+      },
+      "scan_matches": 497,
+      "landmark_corrections": 107,
+      "active_loc_triggers": 0,
+      "replan_count": 0,
+      "task_results": [
+        {
+          "task_id": "S6_T1",
+          "task_type": "goto_semantic",
+          "target_alias": "Shelf_C",
+          "status": "TARGET_NOT_FOUND",
+          "detail": "Static Map mode uses stale Session 1 coordinates and cannot relocate target.",
+          "duration_s": 41.66,
+          "distance_m": 11.9,
+          "replans": 0
+        },
+        {
+          "task_id": "S6_T2",
+          "task_type": "goto_semantic",
+          "target_alias": "Service_Station",
+          "status": "PATH_BLOCKED",
+          "detail": "Target area is inaccessible and unobserved; target NOT marked missing.",
+          "duration_s": 25.89,
+          "distance_m": 6.1,
+          "replans": 0
+        },
+        {
+          "task_id": "S6_T3",
+          "task_type": "goto_semantic",
+          "target_alias": "Shelf_B",
+          "status": "SUCCESS",
+          "detail": "Shelf_B reached and visually confirmed.",
+          "duration_s": 20.1,
+          "distance_m": 6.23,
+          "replans": 0
+        },
+        {
+          "task_id": "S6_T4",
+          "task_type": "return_home",
+          "target_alias": "Start_Dock",
+          "status": "SUCCESS",
+          "detail": "Return home navigation ended with REACHED.",
+          "duration_s": 35.04,
+          "distance_m": 11.95,
+          "replans": 0
+        }
+      ]
+    }
+  ]
+}

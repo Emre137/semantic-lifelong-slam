@@ -1,0 +1,204 @@
+{
+  "current_session": 5,
+  "next_id": 7,
+  "objects": [
+    {
+      "object_id": "obj_001",
+      "alias": "Landmark_1",
+      "object_type": "landmark",
+      "position": [
+        -4.9682,
+        -2.3634
+      ],
+      "previous_position": null,
+      "color_rgb": [
+        0.65,
+        0.2,
+        0.8
+      ],
+      "size": [
+        0.36,
+        0.36
+      ],
+      "last_observed_session": 5,
+      "confidence": 0.99,
+      "status": "active",
+      "observation_count": 1389,
+      "history": [
+        {
+          "session": 5,
+          "event": "created",
+          "position": [
+            -3.58,
+            -0.4
+          ]
+        }
+      ]
+    },
+    {
+      "object_id": "obj_002",
+      "alias": "Shelf_C",
+      "object_type": "shelf",
+      "position": [
+        -3.1716,
+        3.7945
+      ],
+      "previous_position": null,
+      "color_rgb": [
+        0.18,
+        0.72,
+        0.35
+      ],
+      "size": [
+        0.471,
+        0.866
+      ],
+      "last_observed_session": 5,
+      "confidence": 0.99,
+      "status": "active",
+      "observation_count": 394,
+      "history": [
+        {
+          "session": 5,
+          "event": "created",
+          "position": [
+            -3.417,
+            3.95
+          ]
+        }
+      ]
+    },
+    {
+      "object_id": "obj_003",
+      "alias": "Shelf_A",
+      "object_type": "shelf",
+      "position": [
+        -5.1964,
+        4.3725
+      ],
+      "previous_position": null,
+      "color_rgb": [
+        0.15,
+        0.45,
+        0.85
+      ],
+      "size": [
+        1.479,
+        1.177
+      ],
+      "last_observed_session": 5,
+      "confidence": 0.99,
+      "status": "active",
+      "observation_count": 266,
+      "history": [
+        {
+          "session": 5,
+          "event": "created",
+          "position": [
+            -6.016,
+            4.036
+          ]
+        }
+      ]
+    },
+    {
+      "object_id": "obj_004",
+      "alias": "Service_Station",
+      "object_type": "service_station",
+      "position": [
+        0.5803,
+        4.1223
+      ],
+      "previous_position": null,
+      "color_rgb": [
+        0.12,
+        0.75,
+        0.82
+      ],
+      "size": [
+        1.814,
+        1.703
+      ],
+      "last_observed_session": 5,
+      "confidence": 0.99,
+      "status": "active",
+      "observation_count": 260,
+      "history": [
+        {
+          "session": 5,
+          "event": "created",
+          "position": [
+            -0.181,
+            4.144
+          ]
+        }
+      ]
+    },
+    {
+      "object_id": "obj_005",
+      "alias": "Landmark_5",
+      "object_type": "landmark",
+      "position": [
+        2.2279,
+        -2.3307
+      ],
+      "previous_position": null,
+      "color_rgb": [
+        0.65,
+        0.2,
+        0.8
+      ],
+      "size": [
+        0.36,
+        0.36
+      ],
+      "last_observed_session": 5,
+      "confidence": 0.99,
+      "status": "active",
+      "observation_count": 926,
+      "history": [
+        {
+          "session": 5,
+          "event": "created",
+          "position": [
+            3.456,
+            -2.146
+          ]
+        }
+      ]
+    },
+    {
+      "object_id": "obj_006",
+      "alias": "Shelf_B",
+      "object_type": "shelf",
+      "position": [
+        4.6946,
+        4.1343
+      ],
+      "previous_position": null,
+      "color_rgb": [
+        0.17,
+        0.47,
+        0.83
+      ],
+      "size": [
+        1.621,
+        1.423
+      ],
+      "last_observed_session": 5,
+      "confidence": 0.99,
+      "status": "active",
+      "observation_count": 367,
+      "history": [
+        {
+          "session": 5,
+          "event": "created",
+          "position": [
+            4.133,
+            4.17
+          ]
+        }
+      ]
+    }
+  ]
+}

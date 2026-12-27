@@ -1,0 +1,1925 @@
+#VRML_SIM R2027a utf8
+
+WorldInfo {
+  info [
+    "Lifelong Semantic SLAM and Adaptive Robot Navigation"
+    "Multi-session service robot simulation environment for Computer Engineering Robotics."
+  ]
+  title "Lifelong Semantic SLAM Building"
+  basicTimeStep 32
+  contactProperties [
+    ContactProperties {
+      material1 "default"
+      material2 "caster"
+      coulombFriction [
+        0.005
+      ]
+      bounce 0
+      bumpSound ""
+      rollSound ""
+      slideSound ""
+    }
+    ContactProperties {
+      material1 "default"
+      material2 "wheel"
+      coulombFriction [
+        1.5
+      ]
+      bounce 0
+      bumpSound ""
+      rollSound ""
+      slideSound ""
+    }
+  ]
+}
+Viewpoint {
+  fieldOfView 0.785
+  orientation -0.448591 0.448591 0.773002 1.825471
+  position 0 -9.8 17.5
+}
+Background {
+  skyColor [
+    0.86 0.90 0.95
+  ]
+}
+DirectionalLight {
+  ambientIntensity 0.72
+  color 1 0.99 0.97
+  direction 0.28 0.35 -1
+  intensity 1.15
+  castShadows FALSE
+}
+
+# =========================================================
+# FLOOR, ZONE MATS & FLOOR ROOM LABELS (Non-colliding)
+# =========================================================
+DEF FLOOR Solid {
+  translation 0 0 -0.05
+  children [
+    Shape {
+      appearance PBRAppearance {
+        baseColorMap ImageTexture {
+          url [
+            "textures/floor_tile.png"
+          ]
+        }
+        roughness 0.88
+        metalness 0.02
+        textureTransform TextureTransform {
+          scale 14 10
+        }
+      }
+      geometry Box {
+        size 14.32 10.32 0.1
+      }
+    }
+  ]
+  name "floor"
+  boundingObject Box {
+    size 14.32 10.32 0.1
+  }
+  locked TRUE
+}
+
+# Soft color-coded floor zone mats (z=0.002, zero collision, below LiDAR)
+Transform {
+  translation -5.6 0.45 0.002
+  children [
+    Shape {
+      appearance PBRAppearance {
+        baseColor 0.78 0.93 0.81
+        roughness 0.95
+        metalness 0
+      }
+      geometry Box {
+        size 1.9 1.65 0.004
+      }
+    }
+  ]
+}
+
+Transform {
+  translation -4.65 3.25 0.002
+  children [
+    Shape {
+      appearance PBRAppearance {
+        baseColor 0.85 0.90 0.97
+        roughness 0.95
+        metalness 0
+      }
+      geometry Box {
+        size 4.4 3.25 0.004
+      }
+    }
+  ]
+}
+
+Transform {
+  translation 0 3.25 0.002
+  children [
+    Shape {
+      appearance PBRAppearance {
+        baseColor 0.84 0.95 0.94
+        roughness 0.95
+        metalness 0
+      }
+      geometry Box {
+        size 4.35 3.25 0.004
+      }
+    }
+  ]
+}
+
+Transform {
+  translation 4.65 3.25 0.002
+  children [
+    Shape {
+      appearance PBRAppearance {
+        baseColor 0.88 0.87 0.97
+        roughness 0.95
+        metalness 0
+      }
+      geometry Box {
+        size 4.4 3.25 0.004
+      }
+    }
+  ]
+}
+
+Transform {
+  translation 0 -3.55 0.002
+  children [
+    Shape {
+      appearance PBRAppearance {
+        baseColor 0.96 0.92 0.85
+        roughness 0.95
+        metalness 0
+      }
+      geometry Box {
+        size 8.4 2.45 0.004
+      }
+    }
+  ]
+}
+
+# Crisp Turkish Room & Corridor Floor Plaques (z=0.005, non-colliding)
+Transform {
+  translation -4.65 2.05 0.005
+  children [
+    Shape {
+      appearance PBRAppearance {
+        baseColorMap ImageTexture {
+          url [
+            "textures/label_depo_a.png"
+          ]
+        }
+        roughness 0.9
+        metalness 0
+      }
+      geometry Box {
+        size 1.75 0.56 0.002
+      }
+    }
+  ]
+}
+
+Transform {
+  translation 0 2.15 0.005
+  children [
+    Shape {
+      appearance PBRAppearance {
+        baseColorMap ImageTexture {
+          url [
+            "textures/label_service.png"
+          ]
+        }
+        roughness 0.9
+        metalness 0
+      }
+      geometry Box {
+        size 1.90 0.58 0.002
+      }
+    }
+  ]
+}
+
+Transform {
+  translation 4.65 2.05 0.005
+  children [
+    Shape {
+      appearance PBRAppearance {
+        baseColorMap ImageTexture {
+          url [
+            "textures/label_depo_b.png"
+          ]
+        }
+        roughness 0.9
+        metalness 0
+      }
+      geometry Box {
+        size 1.75 0.56 0.002
+      }
+    }
+  ]
+}
+
+Transform {
+  translation -5.60 -0.22 0.005
+  children [
+    Shape {
+      appearance PBRAppearance {
+        baseColorMap ImageTexture {
+          url [
+            "textures/label_start.png"
+          ]
+        }
+        roughness 0.9
+        metalness 0
+      }
+      geometry Box {
+        size 1.65 0.52 0.002
+      }
+    }
+  ]
+}
+
+Transform {
+  translation -0.45 0.50 0.005
+  children [
+    Shape {
+      appearance PBRAppearance {
+        baseColorMap ImageTexture {
+          url [
+            "textures/label_main_corridor.png"
+          ]
+        }
+        roughness 0.9
+        metalness 0
+      }
+      geometry Box {
+        size 2.10 0.62 0.002
+      }
+    }
+  ]
+}
+
+Transform {
+  translation 0 -3.55 0.005
+  children [
+    Shape {
+      appearance PBRAppearance {
+        baseColorMap ImageTexture {
+          url [
+            "textures/label_alt_corridor.png"
+          ]
+        }
+        roughness 0.9
+        metalness 0
+      }
+      geometry Box {
+        size 2.55 0.72 0.002
+      }
+    }
+  ]
+}
+
+# =========================================================
+# PERMANENT STRUCTURAL WALLS (Static Map Layer)
+# =========================================================
+DEF WALL_NORTH Solid {
+  translation 0 5.0 0.45
+  children [
+    Shape {
+      appearance PBRAppearance {
+        baseColor 0.28 0.33 0.40
+        roughness 0.75
+        metalness 0.08
+      }
+      geometry Box {
+        size 14.16 0.16 0.90
+      }
+    }
+    Transform {
+      translation 0 0 0.46
+      children [
+        Shape {
+          appearance PBRAppearance {
+            baseColor 0.18 0.22 0.28
+            roughness 0.5
+            metalness 0.2
+          }
+          geometry Box {
+            size 14.18 0.19 0.03
+          }
+        }
+      ]
+    }
+  ]
+  name "wall_north"
+  boundingObject Box {
+    size 14.16 0.16 0.90
+  }
+  locked TRUE
+}
+
+DEF WALL_SOUTH Solid {
+  translation 0 -5.0 0.45
+  children [
+    Shape {
+      appearance PBRAppearance {
+        baseColor 0.28 0.33 0.40
+        roughness 0.75
+        metalness 0.08
+      }
+      geometry Box {
+        size 14.16 0.16 0.90
+      }
+    }
+    Transform {
+      translation 0 0 0.46
+      children [
+        Shape {
+          appearance PBRAppearance {
+            baseColor 0.18 0.22 0.28
+            roughness 0.5
+            metalness 0.2
+          }
+          geometry Box {
+            size 14.18 0.19 0.03
+          }
+        }
+      ]
+    }
+  ]
+  name "wall_south"
+  boundingObject Box {
+    size 14.16 0.16 0.90
+  }
+  locked TRUE
+}
+
+DEF WALL_WEST Solid {
+  translation -7.0 0 0.45
+  children [
+    Shape {
+      appearance PBRAppearance {
+        baseColor 0.28 0.33 0.40
+        roughness 0.75
+        metalness 0.08
+      }
+      geometry Box {
+        size 0.16 10.16 0.90
+      }
+    }
+    Transform {
+      translation 0 0 0.46
+      children [
+        Shape {
+          appearance PBRAppearance {
+            baseColor 0.18 0.22 0.28
+            roughness 0.5
+            metalness 0.2
+          }
+          geometry Box {
+            size 0.19 10.18 0.03
+          }
+        }
+      ]
+    }
+  ]
+  name "wall_west"
+  boundingObject Box {
+    size 0.16 10.16 0.90
+  }
+  locked TRUE
+}
+
+DEF WALL_EAST Solid {
+  translation 7.0 0 0.45
+  children [
+    Shape {
+      appearance PBRAppearance {
+        baseColor 0.28 0.33 0.40
+        roughness 0.75
+        metalness 0.08
+      }
+      geometry Box {
+        size 0.16 10.16 0.90
+      }
+    }
+    Transform {
+      translation 0 0 0.46
+      children [
+        Shape {
+          appearance PBRAppearance {
+            baseColor 0.18 0.22 0.28
+            roughness 0.5
+            metalness 0.2
+          }
+          geometry Box {
+            size 0.19 10.18 0.03
+          }
+        }
+      ]
+    }
+  ]
+  name "wall_east"
+  boundingObject Box {
+    size 0.16 10.16 0.90
+  }
+  locked TRUE
+}
+
+# Room Vertical Partitions
+DEF WALL_DIV_LEFT Solid {
+  translation -2.3 3.25 0.45
+  children [
+    Shape {
+      appearance PBRAppearance {
+        baseColor 0.37 0.42 0.49
+        roughness 0.78
+        metalness 0.05
+      }
+      geometry Box {
+        size 0.16 3.50 0.90
+      }
+    }
+    Transform {
+      translation 0 0 0.46
+      children [
+        Shape {
+          appearance PBRAppearance {
+            baseColor 0.22 0.26 0.33
+            roughness 0.5
+            metalness 0.15
+          }
+          geometry Box {
+            size 0.18 3.52 0.025
+          }
+        }
+      ]
+    }
+  ]
+  name "wall_div_left"
+  boundingObject Box {
+    size 0.16 3.50 0.90
+  }
+  locked TRUE
+}
+
+DEF WALL_DIV_RIGHT Solid {
+  translation 2.3 3.25 0.45
+  children [
+    Shape {
+      appearance PBRAppearance {
+        baseColor 0.37 0.42 0.49
+        roughness 0.78
+        metalness 0.05
+      }
+      geometry Box {
+        size 0.16 3.50 0.90
+      }
+    }
+    Transform {
+      translation 0 0 0.46
+      children [
+        Shape {
+          appearance PBRAppearance {
+            baseColor 0.22 0.26 0.33
+            roughness 0.5
+            metalness 0.15
+          }
+          geometry Box {
+            size 0.18 3.52 0.025
+          }
+        }
+      ]
+    }
+  ]
+  name "wall_div_right"
+  boundingObject Box {
+    size 0.16 3.50 0.90
+  }
+  locked TRUE
+}
+
+# Room Front Walls along y = 1.5 with 1.50m doorways
+DEF WALL_A_LEFT Solid {
+  translation -6.2 1.5 0.45
+  children [
+    Shape {
+      appearance PBRAppearance {
+        baseColor 0.37 0.42 0.49
+        roughness 0.78
+        metalness 0.05
+      }
+      geometry Box {
+        size 1.60 0.16 0.90
+      }
+    }
+    Transform {
+      translation 0 0 0.46
+      children [
+        Shape {
+          appearance PBRAppearance {
+            baseColor 0.22 0.26 0.33
+            roughness 0.5
+            metalness 0.15
+          }
+          geometry Box {
+            size 1.62 0.18 0.025
+          }
+        }
+      ]
+    }
+  ]
+  name "wall_a_left"
+  boundingObject Box {
+    size 1.60 0.16 0.90
+  }
+  locked TRUE
+}
+
+DEF WALL_A_RIGHT Solid {
+  translation -3.1 1.5 0.45
+  children [
+    Shape {
+      appearance PBRAppearance {
+        baseColor 0.37 0.42 0.49
+        roughness 0.78
+        metalness 0.05
+      }
+      geometry Box {
+        size 1.60 0.16 0.90
+      }
+    }
+    Transform {
+      translation 0 0 0.46
+      children [
+        Shape {
+          appearance PBRAppearance {
+            baseColor 0.22 0.26 0.33
+            roughness 0.5
+            metalness 0.15
+          }
+          geometry Box {
+            size 1.62 0.18 0.025
+          }
+        }
+      ]
+    }
+  ]
+  name "wall_a_right"
+  boundingObject Box {
+    size 1.60 0.16 0.90
+  }
+  locked TRUE
+}
+
+DEF WALL_SVC_LEFT Solid {
+  translation -1.525 1.5 0.45
+  children [
+    Shape {
+      appearance PBRAppearance {
+        baseColor 0.37 0.42 0.49
+        roughness 0.78
+        metalness 0.05
+      }
+      geometry Box {
+        size 1.55 0.16 0.90
+      }
+    }
+    Transform {
+      translation 0 0 0.46
+      children [
+        Shape {
+          appearance PBRAppearance {
+            baseColor 0.22 0.26 0.33
+            roughness 0.5
+            metalness 0.15
+          }
+          geometry Box {
+            size 1.57 0.18 0.025
+          }
+        }
+      ]
+    }
+  ]
+  name "wall_svc_left"
+  boundingObject Box {
+    size 1.55 0.16 0.90
+  }
+  locked TRUE
+}
+
+DEF WALL_SVC_RIGHT Solid {
+  translation 1.525 1.5 0.45
+  children [
+    Shape {
+      appearance PBRAppearance {
+        baseColor 0.37 0.42 0.49
+        roughness 0.78
+        metalness 0.05
+      }
+      geometry Box {
+        size 1.55 0.16 0.90
+      }
+    }
+    Transform {
+      translation 0 0 0.46
+      children [
+        Shape {
+          appearance PBRAppearance {
+            baseColor 0.22 0.26 0.33
+            roughness 0.5
+            metalness 0.15
+          }
+          geometry Box {
+            size 1.57 0.18 0.025
+          }
+        }
+      ]
+    }
+  ]
+  name "wall_svc_right"
+  boundingObject Box {
+    size 1.55 0.16 0.90
+  }
+  locked TRUE
+}
+
+DEF WALL_B_LEFT Solid {
+  translation 3.1 1.5 0.45
+  children [
+    Shape {
+      appearance PBRAppearance {
+        baseColor 0.37 0.42 0.49
+        roughness 0.78
+        metalness 0.05
+      }
+      geometry Box {
+        size 1.60 0.16 0.90
+      }
+    }
+    Transform {
+      translation 0 0 0.46
+      children [
+        Shape {
+          appearance PBRAppearance {
+            baseColor 0.22 0.26 0.33
+            roughness 0.5
+            metalness 0.15
+          }
+          geometry Box {
+            size 1.62 0.18 0.025
+          }
+        }
+      ]
+    }
+  ]
+  name "wall_b_left"
+  boundingObject Box {
+    size 1.60 0.16 0.90
+  }
+  locked TRUE
+}
+
+DEF WALL_B_RIGHT Solid {
+  translation 6.2 1.5 0.45
+  children [
+    Shape {
+      appearance PBRAppearance {
+        baseColor 0.37 0.42 0.49
+        roughness 0.78
+        metalness 0.05
+      }
+      geometry Box {
+        size 1.60 0.16 0.90
+      }
+    }
+    Transform {
+      translation 0 0 0.46
+      children [
+        Shape {
+          appearance PBRAppearance {
+            baseColor 0.22 0.26 0.33
+            roughness 0.5
+            metalness 0.15
+          }
+          geometry Box {
+            size 1.62 0.18 0.025
+          }
+        }
+      ]
+    }
+  ]
+  name "wall_b_right"
+  boundingObject Box {
+    size 1.60 0.16 0.90
+  }
+  locked TRUE
+}
+
+# Central Corridor Island separating Main Corridor and Alternative Corridor
+DEF CENTRAL_ISLAND Solid {
+  translation 0 -1.3 0.45
+  children [
+    Shape {
+      appearance PBRAppearance {
+        baseColor 0.33 0.38 0.46
+        roughness 0.75
+        metalness 0.08
+      }
+      geometry Box {
+        size 6.80 1.80 0.90
+      }
+    }
+    Transform {
+      translation 0 0 0.46
+      children [
+        Shape {
+          appearance PBRAppearance {
+            baseColor 0.22 0.26 0.33
+            roughness 0.5
+            metalness 0.2
+          }
+          geometry Box {
+            size 6.84 1.84 0.03
+          }
+        }
+      ]
+    }
+  ]
+  name "central_island"
+  boundingObject Box {
+    size 6.80 1.80 0.90
+  }
+  locked TRUE
+}
+
+# =========================================================
+# PERMANENT STRUCTURAL LANDMARKS (For Active Localization)
+# =========================================================
+DEF LANDMARK_1 Solid {
+  translation -3.58 -0.40 0.46
+  children [
+    Shape {
+      appearance PBRAppearance {
+        baseColor 0.65 0.20 0.80
+        roughness 0.4
+        metalness 0.15
+      }
+      geometry Cylinder {
+        height 0.92
+        radius 0.18
+      }
+    }
+    Transform {
+      translation 0 0 0.47
+      children [
+        Shape {
+          appearance PBRAppearance {
+            baseColor 0.85 0.40 1.0
+            emissiveColor 0.55 0.15 0.75
+            roughness 0.2
+            metalness 0.1
+          }
+          geometry Cylinder {
+            height 0.04
+            radius 0.19
+          }
+        }
+      ]
+    }
+  ]
+  name "landmark_1"
+  model "landmark"
+  boundingObject Cylinder {
+    height 0.92
+    radius 0.18
+  }
+  recognitionColors [
+    0.65 0.20 0.80
+  ]
+  locked TRUE
+}
+
+DEF LANDMARK_2 Solid {
+  translation 3.58 -0.40 0.46
+  children [
+    Shape {
+      appearance PBRAppearance {
+        baseColor 0.65 0.20 0.80
+        roughness 0.4
+        metalness 0.15
+      }
+      geometry Cylinder {
+        height 0.92
+        radius 0.18
+      }
+    }
+    Transform {
+      translation 0 0 0.47
+      children [
+        Shape {
+          appearance PBRAppearance {
+            baseColor 0.85 0.40 1.0
+            emissiveColor 0.55 0.15 0.75
+            roughness 0.2
+            metalness 0.1
+          }
+          geometry Cylinder {
+            height 0.04
+            radius 0.19
+          }
+        }
+      ]
+    }
+  ]
+  name "landmark_2"
+  model "landmark"
+  boundingObject Cylinder {
+    height 0.92
+    radius 0.18
+  }
+  recognitionColors [
+    0.65 0.20 0.80
+  ]
+  locked TRUE
+}
+
+DEF LANDMARK_3 Solid {
+  translation -3.58 -2.20 0.46
+  children [
+    Shape {
+      appearance PBRAppearance {
+        baseColor 0.65 0.20 0.80
+        roughness 0.4
+        metalness 0.15
+      }
+      geometry Cylinder {
+        height 0.92
+        radius 0.18
+      }
+    }
+    Transform {
+      translation 0 0 0.47
+      children [
+        Shape {
+          appearance PBRAppearance {
+            baseColor 0.85 0.40 1.0
+            emissiveColor 0.55 0.15 0.75
+            roughness 0.2
+            metalness 0.1
+          }
+          geometry Cylinder {
+            height 0.04
+            radius 0.19
+          }
+        }
+      ]
+    }
+  ]
+  name "landmark_3"
+  model "landmark"
+  boundingObject Cylinder {
+    height 0.92
+    radius 0.18
+  }
+  recognitionColors [
+    0.65 0.20 0.80
+  ]
+  locked TRUE
+}
+
+DEF LANDMARK_4 Solid {
+  translation 3.58 -2.20 0.46
+  children [
+    Shape {
+      appearance PBRAppearance {
+        baseColor 0.65 0.20 0.80
+        roughness 0.4
+        metalness 0.15
+      }
+      geometry Cylinder {
+        height 0.92
+        radius 0.18
+      }
+    }
+    Transform {
+      translation 0 0 0.47
+      children [
+        Shape {
+          appearance PBRAppearance {
+            baseColor 0.85 0.40 1.0
+            emissiveColor 0.55 0.15 0.75
+            roughness 0.2
+            metalness 0.1
+          }
+          geometry Cylinder {
+            height 0.04
+            radius 0.19
+          }
+        }
+      ]
+    }
+  ]
+  name "landmark_4"
+  model "landmark"
+  boundingObject Cylinder {
+    height 0.92
+    radius 0.18
+  }
+  recognitionColors [
+    0.65 0.20 0.80
+  ]
+  locked TRUE
+}
+
+# =========================================================
+# DYNAMIC FRAMED SLIDING DOORS (Controlled by Supervisor)
+# =========================================================
+DEF DOOR_A Solid {
+  translation -6.15 1.66 0.425
+  children [
+    Shape {
+      appearance PBRAppearance {
+        baseColor 0.70 0.40 0.15
+        roughness 0.55
+        metalness 0.12
+      }
+      geometry Box {
+        size 1.44 0.10 0.85
+      }
+    }
+    # Metallic top trim & frosted glass vision strip
+    Transform {
+      translation 0 0 0.43
+      children [
+        Shape {
+          appearance PBRAppearance {
+            baseColor 0.20 0.22 0.26
+            roughness 0.4
+            metalness 0.4
+          }
+          geometry Box {
+            size 1.46 0.12 0.03
+          }
+        }
+      ]
+    }
+    Transform {
+      translation 0 0 0.18
+      children [
+        Shape {
+          appearance PBRAppearance {
+            baseColor 0.78 0.88 0.95
+            roughness 0.15
+            metalness 0.1
+          }
+          geometry Box {
+            size 1.10 0.11 0.18
+          }
+        }
+      ]
+    }
+  ]
+  name "door_a"
+  model "door"
+  boundingObject Box {
+    size 1.44 0.10 0.85
+  }
+  recognitionColors [
+    0.72 0.38 0.12
+  ]
+}
+
+DEF DOOR_SVC Solid {
+  translation -1.52 1.66 0.425
+  children [
+    Shape {
+      appearance PBRAppearance {
+        baseColor 0.70 0.40 0.15
+        roughness 0.55
+        metalness 0.12
+      }
+      geometry Box {
+        size 1.44 0.10 0.85
+      }
+    }
+    Transform {
+      translation 0 0 0.43
+      children [
+        Shape {
+          appearance PBRAppearance {
+            baseColor 0.20 0.22 0.26
+            roughness 0.4
+            metalness 0.4
+          }
+          geometry Box {
+            size 1.46 0.12 0.03
+          }
+        }
+      ]
+    }
+    Transform {
+      translation 0 0 0.18
+      children [
+        Shape {
+          appearance PBRAppearance {
+            baseColor 0.78 0.88 0.95
+            roughness 0.15
+            metalness 0.1
+          }
+          geometry Box {
+            size 1.10 0.11 0.18
+          }
+        }
+      ]
+    }
+  ]
+  name "door_svc"
+  model "door"
+  boundingObject Box {
+    size 1.44 0.10 0.85
+  }
+  recognitionColors [
+    0.72 0.38 0.12
+  ]
+}
+
+DEF DOOR_B Solid {
+  translation 6.15 1.66 0.425
+  children [
+    Shape {
+      appearance PBRAppearance {
+        baseColor 0.70 0.40 0.15
+        roughness 0.55
+        metalness 0.12
+      }
+      geometry Box {
+        size 1.44 0.10 0.85
+      }
+    }
+    Transform {
+      translation 0 0 0.43
+      children [
+        Shape {
+          appearance PBRAppearance {
+            baseColor 0.20 0.22 0.26
+            roughness 0.4
+            metalness 0.4
+          }
+          geometry Box {
+            size 1.46 0.12 0.03
+          }
+        }
+      ]
+    }
+    Transform {
+      translation 0 0 0.18
+      children [
+        Shape {
+          appearance PBRAppearance {
+            baseColor 0.78 0.88 0.95
+            roughness 0.15
+            metalness 0.1
+          }
+          geometry Box {
+            size 1.10 0.11 0.18
+          }
+        }
+      ]
+    }
+  ]
+  name "door_b"
+  model "door"
+  boundingObject Box {
+    size 1.44 0.10 0.85
+  }
+  recognitionColors [
+    0.72 0.38 0.12
+  ]
+}
+
+# =========================================================
+# TEMPORARY SAFETY BARRICADES (Hazard-Striped Obstacles)
+# =========================================================
+DEF TEMP_OBSTACLE_MAIN Solid {
+  translation 0 0 -3.0
+  children [
+    Shape {
+      appearance PBRAppearance {
+        baseColorMap ImageTexture {
+          url [
+            "textures/hazard_stripes.png"
+          ]
+        }
+        roughness 0.45
+        metalness 0.1
+        textureTransform TextureTransform {
+          scale 2 1
+        }
+      }
+      geometry Box {
+        size 0.55 1.76 0.52
+      }
+    }
+    # Dark steel base & top amber warning beacon
+    Transform {
+      translation 0 0 -0.255
+      children [
+        Shape {
+          appearance PBRAppearance {
+            baseColor 0.18 0.20 0.24
+            roughness 0.6
+            metalness 0.4
+          }
+          geometry Box {
+            size 0.60 1.78 0.04
+          }
+        }
+      ]
+    }
+    Transform {
+      translation 0 0.65 0.30
+      children [
+        Shape {
+          appearance PBRAppearance {
+            baseColor 1.0 0.55 0.05
+            emissiveColor 0.85 0.35 0.0
+            roughness 0.2
+            metalness 0.1
+          }
+          geometry Cylinder {
+            height 0.08
+            radius 0.06
+          }
+        }
+      ]
+    }
+    Transform {
+      translation 0 -0.65 0.30
+      children [
+        Shape {
+          appearance PBRAppearance {
+            baseColor 1.0 0.55 0.05
+            emissiveColor 0.85 0.35 0.0
+            roughness 0.2
+            metalness 0.1
+          }
+          geometry Cylinder {
+            height 0.08
+            radius 0.06
+          }
+        }
+      ]
+    }
+  ]
+  name "temp_obstacle_main"
+  model "obstacle"
+  boundingObject Box {
+    size 0.55 1.76 0.55
+  }
+  recognitionColors [
+    0.90 0.20 0.15
+  ]
+}
+
+DEF TEMP_OBSTACLE_ALT Solid {
+  translation 0 -1.0 -3.0
+  children [
+    Shape {
+      appearance PBRAppearance {
+        baseColorMap ImageTexture {
+          url [
+            "textures/hazard_stripes.png"
+          ]
+        }
+        roughness 0.45
+        metalness 0.1
+        textureTransform TextureTransform {
+          scale 3 1
+        }
+      }
+      geometry Box {
+        size 0.55 2.66 0.52
+      }
+    }
+    Transform {
+      translation 0 0 -0.255
+      children [
+        Shape {
+          appearance PBRAppearance {
+            baseColor 0.18 0.20 0.24
+            roughness 0.6
+            metalness 0.4
+          }
+          geometry Box {
+            size 0.60 2.68 0.04
+          }
+        }
+      ]
+    }
+  ]
+  name "temp_obstacle_alt"
+  model "obstacle"
+  boundingObject Box {
+    size 0.55 2.66 0.55
+  }
+  recognitionColors [
+    0.90 0.20 0.15
+  ]
+}
+
+# =========================================================
+# REALISTIC MULTI-TIER INDUSTRIAL SHELVES & SEMANTIC OBJECTS
+# =========================================================
+# SHELF_A (Royal Blue Industrial Storage Rack - Depo A)
+DEF SHELF_A Solid {
+  translation -5.6 4.1 0.36
+  children [
+    # 4 vertical steel corner posts
+    Transform { translation -0.42 -0.20 0 children [ Shape { appearance PBRAppearance { baseColor 0.20 0.23 0.28 roughness 0.45 metalness 0.6 } geometry Box { size 0.04 0.04 0.72 } } ] }
+    Transform { translation 0.42 -0.20 0 children [ Shape { appearance PBRAppearance { baseColor 0.20 0.23 0.28 roughness 0.45 metalness 0.6 } geometry Box { size 0.04 0.04 0.72 } } ] }
+    Transform { translation -0.42 0.20 0 children [ Shape { appearance PBRAppearance { baseColor 0.20 0.23 0.28 roughness 0.45 metalness 0.6 } geometry Box { size 0.04 0.04 0.72 } } ] }
+    Transform { translation 0.42 0.20 0 children [ Shape { appearance PBRAppearance { baseColor 0.20 0.23 0.28 roughness 0.45 metalness 0.6 } geometry Box { size 0.04 0.04 0.72 } } ] }
+    # Solid steel back panel (ensures clean LiDAR silhouette from every angle)
+    Transform { translation 0 0.205 0 children [ Shape { appearance PBRAppearance { baseColor 0.32 0.36 0.42 roughness 0.6 metalness 0.4 } geometry Box { size 0.86 0.025 0.68 } } ] }
+    # 3 horizontal metal shelf decks
+    Transform { translation 0 0 -0.32 children [ Shape { appearance PBRAppearance { baseColor 0.45 0.49 0.55 roughness 0.5 metalness 0.5 } geometry Box { size 0.88 0.43 0.03 } } ] }
+    Transform { translation 0 0 -0.02 children [ Shape { appearance PBRAppearance { baseColor 0.45 0.49 0.55 roughness 0.5 metalness 0.5 } geometry Box { size 0.88 0.43 0.03 } } ] }
+    Transform { translation 0 0 0.28 children [ Shape { appearance PBRAppearance { baseColor 0.45 0.49 0.55 roughness 0.5 metalness 0.5 } geometry Box { size 0.88 0.43 0.03 } } ] }
+    # Lower tier blue storage bins (spans z_world 0.06..0.33 => right across LiDAR z=0.24!)
+    Transform { translation -0.26 -0.01 -0.17 children [ Shape { appearance PBRAppearance { baseColor 0.15 0.45 0.85 roughness 0.45 metalness 0.1 } geometry Box { size 0.25 0.36 0.26 } } ] }
+    Transform { translation 0.0 -0.01 -0.17 children [ Shape { appearance PBRAppearance { baseColor 0.12 0.40 0.80 roughness 0.45 metalness 0.1 } geometry Box { size 0.24 0.36 0.26 } } ] }
+    Transform { translation 0.26 -0.01 -0.17 children [ Shape { appearance PBRAppearance { baseColor 0.15 0.45 0.85 roughness 0.45 metalness 0.1 } geometry Box { size 0.25 0.36 0.26 } } ] }
+    # Middle tier blue bins
+    Transform { translation -0.24 -0.01 0.12 children [ Shape { appearance PBRAppearance { baseColor 0.18 0.50 0.90 roughness 0.45 metalness 0.1 } geometry Box { size 0.30 0.35 0.23 } } ] }
+    Transform { translation 0.18 -0.01 0.11 children [ Shape { appearance PBRAppearance { baseColor 0.13 0.42 0.82 roughness 0.45 metalness 0.1 } geometry Box { size 0.34 0.35 0.21 } } ] }
+    # Top deck colored identification bar + storage boxes
+    Transform { translation -0.22 0 0.355 children [ Shape { appearance PBRAppearance { baseColor 0.15 0.45 0.85 roughness 0.4 metalness 0.1 } geometry Box { size 0.34 0.32 0.12 } } ] }
+    Transform { translation 0.22 0 0.355 children [ Shape { appearance PBRAppearance { baseColor 0.22 0.55 0.95 roughness 0.4 metalness 0.1 } geometry Box { size 0.30 0.32 0.12 } } ] }
+  ]
+  name "shelf_a"
+  model "shelf"
+  boundingObject Box {
+    size 0.90 0.45 0.72
+  }
+  recognitionColors [
+    0.15 0.45 0.85
+  ]
+}
+
+# SHELF_B (Lookalike Blue Industrial Storage Rack - Depo B, tests Data Association ambiguity!)
+DEF SHELF_B Solid {
+  translation 5.6 4.1 0.36
+  children [
+    Transform { translation -0.42 -0.20 0 children [ Shape { appearance PBRAppearance { baseColor 0.20 0.23 0.28 roughness 0.45 metalness 0.6 } geometry Box { size 0.04 0.04 0.72 } } ] }
+    Transform { translation 0.42 -0.20 0 children [ Shape { appearance PBRAppearance { baseColor 0.20 0.23 0.28 roughness 0.45 metalness 0.6 } geometry Box { size 0.04 0.04 0.72 } } ] }
+    Transform { translation -0.42 0.20 0 children [ Shape { appearance PBRAppearance { baseColor 0.20 0.23 0.28 roughness 0.45 metalness 0.6 } geometry Box { size 0.04 0.04 0.72 } } ] }
+    Transform { translation 0.42 0.20 0 children [ Shape { appearance PBRAppearance { baseColor 0.20 0.23 0.28 roughness 0.45 metalness 0.6 } geometry Box { size 0.04 0.04 0.72 } } ] }
+    Transform { translation 0 0.205 0 children [ Shape { appearance PBRAppearance { baseColor 0.32 0.36 0.42 roughness 0.6 metalness 0.4 } geometry Box { size 0.86 0.025 0.68 } } ] }
+    Transform { translation 0 0 -0.32 children [ Shape { appearance PBRAppearance { baseColor 0.45 0.49 0.55 roughness 0.5 metalness 0.5 } geometry Box { size 0.88 0.43 0.03 } } ] }
+    Transform { translation 0 0 -0.02 children [ Shape { appearance PBRAppearance { baseColor 0.45 0.49 0.55 roughness 0.5 metalness 0.5 } geometry Box { size 0.88 0.43 0.03 } } ] }
+    Transform { translation 0 0 0.28 children [ Shape { appearance PBRAppearance { baseColor 0.45 0.49 0.55 roughness 0.5 metalness 0.5 } geometry Box { size 0.88 0.43 0.03 } } ] }
+    Transform { translation -0.26 -0.01 -0.17 children [ Shape { appearance PBRAppearance { baseColor 0.17 0.47 0.83 roughness 0.45 metalness 0.1 } geometry Box { size 0.25 0.36 0.26 } } ] }
+    Transform { translation 0.0 -0.01 -0.17 children [ Shape { appearance PBRAppearance { baseColor 0.14 0.42 0.79 roughness 0.45 metalness 0.1 } geometry Box { size 0.24 0.36 0.26 } } ] }
+    Transform { translation 0.26 -0.01 -0.17 children [ Shape { appearance PBRAppearance { baseColor 0.17 0.47 0.83 roughness 0.45 metalness 0.1 } geometry Box { size 0.25 0.36 0.26 } } ] }
+    Transform { translation -0.24 -0.01 0.12 children [ Shape { appearance PBRAppearance { baseColor 0.19 0.51 0.87 roughness 0.45 metalness 0.1 } geometry Box { size 0.30 0.35 0.23 } } ] }
+    Transform { translation 0.18 -0.01 0.11 children [ Shape { appearance PBRAppearance { baseColor 0.15 0.44 0.80 roughness 0.45 metalness 0.1 } geometry Box { size 0.34 0.35 0.21 } } ] }
+    Transform { translation -0.22 0 0.355 children [ Shape { appearance PBRAppearance { baseColor 0.17 0.47 0.83 roughness 0.4 metalness 0.1 } geometry Box { size 0.34 0.32 0.12 } } ] }
+    Transform { translation 0.22 0 0.355 children [ Shape { appearance PBRAppearance { baseColor 0.23 0.54 0.90 roughness 0.4 metalness 0.1 } geometry Box { size 0.30 0.32 0.12 } } ] }
+  ]
+  name "shelf_b"
+  model "shelf"
+  boundingObject Box {
+    size 0.90 0.45 0.72
+  }
+  recognitionColors [
+    0.17 0.47 0.83
+  ]
+}
+
+# SHELF_C (Emerald Green Industrial Storage Rack - Relocates from Depo B to Depo A in Session 4!)
+DEF SHELF_C Solid {
+  translation 3.4 4.1 0.36
+  children [
+    Transform { translation -0.395 -0.20 0 children [ Shape { appearance PBRAppearance { baseColor 0.20 0.23 0.28 roughness 0.45 metalness 0.6 } geometry Box { size 0.04 0.04 0.72 } } ] }
+    Transform { translation 0.395 -0.20 0 children [ Shape { appearance PBRAppearance { baseColor 0.20 0.23 0.28 roughness 0.45 metalness 0.6 } geometry Box { size 0.04 0.04 0.72 } } ] }
+    Transform { translation -0.395 0.20 0 children [ Shape { appearance PBRAppearance { baseColor 0.20 0.23 0.28 roughness 0.45 metalness 0.6 } geometry Box { size 0.04 0.04 0.72 } } ] }
+    Transform { translation 0.395 0.20 0 children [ Shape { appearance PBRAppearance { baseColor 0.20 0.23 0.28 roughness 0.45 metalness 0.6 } geometry Box { size 0.04 0.04 0.72 } } ] }
+    Transform { translation 0 0.205 0 children [ Shape { appearance PBRAppearance { baseColor 0.32 0.36 0.42 roughness 0.6 metalness 0.4 } geometry Box { size 0.81 0.025 0.68 } } ] }
+    Transform { translation 0 0 -0.32 children [ Shape { appearance PBRAppearance { baseColor 0.45 0.49 0.55 roughness 0.5 metalness 0.5 } geometry Box { size 0.83 0.43 0.03 } } ] }
+    Transform { translation 0 0 -0.02 children [ Shape { appearance PBRAppearance { baseColor 0.45 0.49 0.55 roughness 0.5 metalness 0.5 } geometry Box { size 0.83 0.43 0.03 } } ] }
+    Transform { translation 0 0 0.28 children [ Shape { appearance PBRAppearance { baseColor 0.45 0.49 0.55 roughness 0.5 metalness 0.5 } geometry Box { size 0.83 0.43 0.03 } } ] }
+    Transform { translation -0.24 -0.01 -0.17 children [ Shape { appearance PBRAppearance { baseColor 0.16 0.70 0.34 roughness 0.45 metalness 0.1 } geometry Box { size 0.24 0.36 0.26 } } ] }
+    Transform { translation 0.0 -0.01 -0.17 children [ Shape { appearance PBRAppearance { baseColor 0.14 0.64 0.30 roughness 0.45 metalness 0.1 } geometry Box { size 0.22 0.36 0.26 } } ] }
+    Transform { translation 0.24 -0.01 -0.17 children [ Shape { appearance PBRAppearance { baseColor 0.16 0.70 0.34 roughness 0.45 metalness 0.1 } geometry Box { size 0.24 0.36 0.26 } } ] }
+    Transform { translation -0.20 -0.01 0.12 children [ Shape { appearance PBRAppearance { baseColor 0.20 0.76 0.38 roughness 0.45 metalness 0.1 } geometry Box { size 0.30 0.35 0.23 } } ] }
+    Transform { translation 0.18 -0.01 0.11 children [ Shape { appearance PBRAppearance { baseColor 0.15 0.66 0.32 roughness 0.45 metalness 0.1 } geometry Box { size 0.30 0.35 0.21 } } ] }
+    Transform { translation -0.19 0 0.355 children [ Shape { appearance PBRAppearance { baseColor 0.18 0.72 0.35 roughness 0.4 metalness 0.1 } geometry Box { size 0.30 0.32 0.12 } } ] }
+    Transform { translation 0.19 0 0.355 children [ Shape { appearance PBRAppearance { baseColor 0.24 0.80 0.42 roughness 0.4 metalness 0.1 } geometry Box { size 0.28 0.32 0.12 } } ] }
+  ]
+  name "shelf_c"
+  model "shelf"
+  boundingObject Box {
+    size 0.85 0.45 0.72
+  }
+  recognitionColors [
+    0.18 0.72 0.35
+  ]
+}
+
+# SERVICE_STATION (Sleek Reception / Service Counter with Terminal Screen)
+DEF SERVICE_STATION Solid {
+  translation 0 4.15 0.325
+  children [
+    # Main counter cabinet
+    Transform {
+      translation 0 0 -0.03
+      children [
+        Shape {
+          appearance PBRAppearance {
+            baseColor 0.90 0.93 0.96
+            roughness 0.4
+            metalness 0.1
+          }
+          geometry Box {
+            size 0.96 0.46 0.58
+          }
+        }
+      ]
+    }
+    # Cyan accent front band (z_world ~ 0.24)
+    Transform {
+      translation 0 -0.235 -0.04
+      children [
+        Shape {
+          appearance PBRAppearance {
+            baseColor 0.12 0.75 0.82
+            emissiveColor 0.04 0.35 0.42
+            roughness 0.3
+            metalness 0.2
+          }
+          geometry Box {
+            size 0.92 0.02 0.14
+          }
+        }
+      ]
+    }
+    # Counter top slab
+    Transform {
+      translation 0 0 0.295
+      children [
+        Shape {
+          appearance PBRAppearance {
+            baseColor 0.12 0.75 0.82
+            roughness 0.35
+            metalness 0.2
+          }
+          geometry Box {
+            size 1.02 0.52 0.05
+          }
+        }
+      ]
+    }
+    # Service terminal monitor on counter top
+    Transform {
+      translation 0 0.05 0.46
+      children [
+        Shape {
+          appearance PBRAppearance {
+            baseColor 0.15 0.18 0.22
+            roughness 0.4
+            metalness 0.3
+          }
+          geometry Box {
+            size 0.42 0.04 0.26
+          }
+        }
+      ]
+    }
+    Transform {
+      translation 0 0.028 0.46
+      children [
+        Shape {
+          appearance PBRAppearance {
+            baseColor 0.15 0.88 0.95
+            emissiveColor 0.08 0.55 0.65
+            roughness 0.2
+            metalness 0.1
+          }
+          geometry Box {
+            size 0.38 0.01 0.22
+          }
+        }
+      ]
+    }
+  ]
+  name "service_station"
+  model "service_station"
+  boundingObject Box {
+    size 1.00 0.50 0.65
+  }
+  recognitionColors [
+    0.12 0.75 0.82
+  ]
+}
+
+# TARGET_CRATE (Reinforced Gold/Amber Delivery Cargo Crate)
+DEF TARGET_CRATE Solid {
+  translation -5.7 2.65 0.24
+  children [
+    Shape {
+      appearance PBRAppearance {
+        baseColor 0.95 0.76 0.10
+        roughness 0.45
+        metalness 0.1
+      }
+      geometry Box {
+        size 0.46 0.46 0.44
+      }
+    }
+    # Top lid & dark crossing cargo straps
+    Transform {
+      translation 0 0 0.23
+      children [
+        Shape {
+          appearance PBRAppearance {
+            baseColor 0.98 0.82 0.18
+            roughness 0.4
+            metalness 0.15
+          }
+          geometry Box {
+            size 0.48 0.48 0.04
+          }
+        }
+      ]
+    }
+    Transform {
+      translation 0 0 0.01
+      children [
+        Shape {
+          appearance PBRAppearance {
+            baseColor 0.22 0.20 0.16
+            roughness 0.5
+            metalness 0.3
+          }
+          geometry Box {
+            size 0.49 0.06 0.47
+          }
+        }
+      ]
+    }
+    Transform {
+      translation 0 0 0.01
+      children [
+        Shape {
+          appearance PBRAppearance {
+            baseColor 0.22 0.20 0.16
+            roughness 0.5
+            metalness 0.3
+          }
+          geometry Box {
+            size 0.06 0.49 0.47
+          }
+        }
+      ]
+    }
+  ]
+  name "target_crate"
+  model "target_crate"
+  boundingObject Box {
+    size 0.48 0.48 0.48
+  }
+  recognitionColors [
+    0.95 0.78 0.10
+  ]
+}
+
+# =========================================================
+# 3D FLOOR VISUALIZATION OVERLAYS (Managed by Supervisor)
+# Zero boundingObject, zero recognitionColors, z=0.014 << LiDAR z=0.24
+# =========================================================
+DEF ROUTE_DOT_0 Transform { translation 0 0 -2.0 children [ Shape { appearance PBRAppearance { baseColor 0.0 0.85 1.0 emissiveColor 0.0 0.70 0.90 roughness 0.3 metalness 0 } geometry Cylinder { height 0.008 radius 0.095 } } ] }
+DEF ROUTE_DOT_1 Transform { translation 0 0 -2.0 children [ Shape { appearance PBRAppearance { baseColor 0.0 0.85 1.0 emissiveColor 0.0 0.70 0.90 roughness 0.3 metalness 0 } geometry Cylinder { height 0.008 radius 0.095 } } ] }
+DEF ROUTE_DOT_2 Transform { translation 0 0 -2.0 children [ Shape { appearance PBRAppearance { baseColor 0.0 0.85 1.0 emissiveColor 0.0 0.70 0.90 roughness 0.3 metalness 0 } geometry Cylinder { height 0.008 radius 0.095 } } ] }
+DEF ROUTE_DOT_3 Transform { translation 0 0 -2.0 children [ Shape { appearance PBRAppearance { baseColor 0.0 0.85 1.0 emissiveColor 0.0 0.70 0.90 roughness 0.3 metalness 0 } geometry Cylinder { height 0.008 radius 0.095 } } ] }
+DEF ROUTE_DOT_4 Transform { translation 0 0 -2.0 children [ Shape { appearance PBRAppearance { baseColor 0.0 0.85 1.0 emissiveColor 0.0 0.70 0.90 roughness 0.3 metalness 0 } geometry Cylinder { height 0.008 radius 0.095 } } ] }
+DEF ROUTE_DOT_5 Transform { translation 0 0 -2.0 children [ Shape { appearance PBRAppearance { baseColor 0.0 0.85 1.0 emissiveColor 0.0 0.70 0.90 roughness 0.3 metalness 0 } geometry Cylinder { height 0.008 radius 0.095 } } ] }
+DEF ROUTE_DOT_6 Transform { translation 0 0 -2.0 children [ Shape { appearance PBRAppearance { baseColor 0.0 0.85 1.0 emissiveColor 0.0 0.70 0.90 roughness 0.3 metalness 0 } geometry Cylinder { height 0.008 radius 0.095 } } ] }
+DEF ROUTE_DOT_7 Transform { translation 0 0 -2.0 children [ Shape { appearance PBRAppearance { baseColor 0.0 0.85 1.0 emissiveColor 0.0 0.70 0.90 roughness 0.3 metalness 0 } geometry Cylinder { height 0.008 radius 0.095 } } ] }
+DEF ROUTE_DOT_8 Transform { translation 0 0 -2.0 children [ Shape { appearance PBRAppearance { baseColor 0.0 0.85 1.0 emissiveColor 0.0 0.70 0.90 roughness 0.3 metalness 0 } geometry Cylinder { height 0.008 radius 0.095 } } ] }
+DEF ROUTE_DOT_9 Transform { translation 0 0 -2.0 children [ Shape { appearance PBRAppearance { baseColor 0.0 0.85 1.0 emissiveColor 0.0 0.70 0.90 roughness 0.3 metalness 0 } geometry Cylinder { height 0.008 radius 0.095 } } ] }
+DEF ROUTE_DOT_10 Transform { translation 0 0 -2.0 children [ Shape { appearance PBRAppearance { baseColor 0.0 0.85 1.0 emissiveColor 0.0 0.70 0.90 roughness 0.3 metalness 0 } geometry Cylinder { height 0.008 radius 0.095 } } ] }
+DEF ROUTE_DOT_11 Transform { translation 0 0 -2.0 children [ Shape { appearance PBRAppearance { baseColor 0.0 0.85 1.0 emissiveColor 0.0 0.70 0.90 roughness 0.3 metalness 0 } geometry Cylinder { height 0.008 radius 0.095 } } ] }
+DEF ROUTE_DOT_12 Transform { translation 0 0 -2.0 children [ Shape { appearance PBRAppearance { baseColor 0.0 0.85 1.0 emissiveColor 0.0 0.70 0.90 roughness 0.3 metalness 0 } geometry Cylinder { height 0.008 radius 0.095 } } ] }
+DEF ROUTE_DOT_13 Transform { translation 0 0 -2.0 children [ Shape { appearance PBRAppearance { baseColor 0.0 0.85 1.0 emissiveColor 0.0 0.70 0.90 roughness 0.3 metalness 0 } geometry Cylinder { height 0.008 radius 0.095 } } ] }
+DEF ROUTE_DOT_14 Transform { translation 0 0 -2.0 children [ Shape { appearance PBRAppearance { baseColor 0.0 0.85 1.0 emissiveColor 0.0 0.70 0.90 roughness 0.3 metalness 0 } geometry Cylinder { height 0.008 radius 0.095 } } ] }
+DEF ROUTE_DOT_15 Transform { translation 0 0 -2.0 children [ Shape { appearance PBRAppearance { baseColor 0.0 0.85 1.0 emissiveColor 0.0 0.70 0.90 roughness 0.3 metalness 0 } geometry Cylinder { height 0.008 radius 0.095 } } ] }
+
+DEF CHANGE_RING_0 Transform { translation 0 0 -2.0 children [ Shape { appearance PBRAppearance { baseColor 0.95 0.18 0.15 emissiveColor 0.85 0.12 0.10 roughness 0.3 metalness 0 } geometry Cylinder { height 0.010 radius 0.28 } } ] }
+DEF CHANGE_RING_1 Transform { translation 0 0 -2.0 children [ Shape { appearance PBRAppearance { baseColor 0.95 0.18 0.15 emissiveColor 0.85 0.12 0.10 roughness 0.3 metalness 0 } geometry Cylinder { height 0.010 radius 0.28 } } ] }
+DEF CHANGE_RING_2 Transform { translation 0 0 -2.0 children [ Shape { appearance PBRAppearance { baseColor 0.95 0.18 0.15 emissiveColor 0.85 0.12 0.10 roughness 0.3 metalness 0 } geometry Cylinder { height 0.010 radius 0.28 } } ] }
+DEF CHANGE_RING_3 Transform { translation 0 0 -2.0 children [ Shape { appearance PBRAppearance { baseColor 0.95 0.18 0.15 emissiveColor 0.85 0.12 0.10 roughness 0.3 metalness 0 } geometry Cylinder { height 0.010 radius 0.28 } } ] }
+DEF CHANGE_RING_4 Transform { translation 0 0 -2.0 children [ Shape { appearance PBRAppearance { baseColor 0.95 0.18 0.15 emissiveColor 0.85 0.12 0.10 roughness 0.3 metalness 0 } geometry Cylinder { height 0.010 radius 0.28 } } ] }
+DEF CHANGE_RING_5 Transform { translation 0 0 -2.0 children [ Shape { appearance PBRAppearance { baseColor 0.95 0.18 0.15 emissiveColor 0.85 0.12 0.10 roughness 0.3 metalness 0 } geometry Cylinder { height 0.010 radius 0.28 } } ] }
+DEF CHANGE_RING_6 Transform { translation 0 0 -2.0 children [ Shape { appearance PBRAppearance { baseColor 0.95 0.18 0.15 emissiveColor 0.85 0.12 0.10 roughness 0.3 metalness 0 } geometry Cylinder { height 0.010 radius 0.28 } } ] }
+DEF CHANGE_RING_7 Transform { translation 0 0 -2.0 children [ Shape { appearance PBRAppearance { baseColor 0.95 0.18 0.15 emissiveColor 0.85 0.12 0.10 roughness 0.3 metalness 0 } geometry Cylinder { height 0.010 radius 0.28 } } ] }
+
+DEF ACTIVE_GOAL_RING Transform {
+  translation 0 0 -2.0
+  children [
+    Shape {
+      appearance PBRAppearance {
+        baseColor 0.10 0.85 0.45
+        emissiveColor 0.08 0.72 0.35
+        roughness 0.25
+        metalness 0
+      }
+      geometry Cylinder {
+        height 0.012
+        radius 0.30
+      }
+    }
+  ]
+}
+
+# =========================================================
+# DIFFERENTIAL-DRIVE SERVICE ROBOT (High-Visibility Design)
+# Physics, wheels, boundingObject and sensors unchanged!
+# =========================================================
+DEF SERVICE_ROBOT Robot {
+  translation -5.6 0.45 0.0
+  rotation 0 0 1 0
+  children [
+    # Main cylindrical lower body (sleek pearl white)
+    Transform {
+      translation 0 0 0.10
+      children [
+        Shape {
+          appearance PBRAppearance {
+            baseColor 0.96 0.97 0.99
+            roughness 0.3
+            metalness 0.15
+          }
+          geometry Cylinder {
+            height 0.135
+            radius 0.158
+          }
+        }
+      ]
+    }
+    # High-visibility glowing electric-cyan LED status ring around chassis
+    Transform {
+      translation 0 0 0.172
+      children [
+        Shape {
+          appearance PBRAppearance {
+            baseColor 0.0 0.88 1.0
+            emissiveColor 0.0 0.72 0.92
+            roughness 0.2
+            metalness 0.1
+          }
+          geometry Cylinder {
+            height 0.022
+            radius 0.163
+          }
+        }
+      ]
+    }
+    # Dark navy top sensor deck
+    Transform {
+      translation 0 0 0.193
+      children [
+        Shape {
+          appearance PBRAppearance {
+            baseColor 0.10 0.16 0.26
+            roughness 0.35
+            metalness 0.25
+          }
+          geometry Cylinder {
+            height 0.024
+            radius 0.145
+          }
+        }
+      ]
+    }
+    # Prominent bright orange directional heading arrow/nose (+X)
+    Transform {
+      translation 0.095 0 0.208
+      children [
+        Shape {
+          appearance PBRAppearance {
+            baseColor 1.0 0.45 0.05
+            emissiveColor 0.85 0.32 0.0
+            roughness 0.25
+            metalness 0.1
+          }
+          geometry Box {
+            size 0.11 0.075 0.018
+          }
+        }
+      ]
+    }
+    Transform {
+      translation 0.145 0 0.208
+      rotation 0 0 1 0.785398
+      children [
+        Shape {
+          appearance PBRAppearance {
+            baseColor 1.0 0.45 0.05
+            emissiveColor 0.85 0.32 0.0
+            roughness 0.25
+            metalness 0.1
+          }
+          geometry Box {
+            size 0.06 0.06 0.018
+          }
+        }
+      ]
+    }
+    # Front caster wheel visual (collision included in Robot compound boundingObject)
+    Transform {
+      translation 0.115 0 0.03
+      children [
+        Shape {
+          appearance PBRAppearance {
+            baseColor 0.2 0.2 0.2
+            roughness 0.5
+            metalness 0.3
+          }
+          geometry Sphere {
+            radius 0.03
+          }
+        }
+      ]
+    }
+    # Rear caster wheel visual
+    Transform {
+      translation -0.115 0 0.03
+      children [
+        Shape {
+          appearance PBRAppearance {
+            baseColor 0.2 0.2 0.2
+            roughness 0.5
+            metalness 0.3
+          }
+          geometry Sphere {
+            radius 0.03
+          }
+        }
+      ]
+    }
+    # Left driven wheel (y = +0.165, R = 0.05)
+    HingeJoint {
+      jointParameters HingeJointParameters {
+        axis 0 1 0
+        anchor 0 0.165 0.05
+      }
+      device [
+        RotationalMotor {
+          name "left_wheel_motor"
+          maxVelocity 15.0
+          maxTorque 12.0
+          sound ""
+        }
+        PositionSensor {
+          name "left_wheel_sensor"
+        }
+      ]
+      endPoint Solid {
+        translation 0 0.165 0.05
+        rotation 1 0 0 1.5707963
+        children [
+          Shape {
+            appearance PBRAppearance {
+              baseColor 0.12 0.12 0.14
+              roughness 0.85
+              metalness 0.05
+            }
+            geometry Cylinder {
+              height 0.028
+              radius 0.05
+            }
+          }
+        ]
+        name "left_wheel"
+        contactMaterial "wheel"
+        boundingObject Cylinder {
+          height 0.028
+          radius 0.05
+        }
+        physics Physics {
+          density -1
+          mass 0.35
+        }
+      }
+    }
+    # Right driven wheel (y = -0.165, R = 0.05)
+    HingeJoint {
+      jointParameters HingeJointParameters {
+        axis 0 1 0
+        anchor 0 -0.165 0.05
+      }
+      device [
+        RotationalMotor {
+          name "right_wheel_motor"
+          maxVelocity 15.0
+          maxTorque 12.0
+          sound ""
+        }
+        PositionSensor {
+          name "right_wheel_sensor"
+        }
+      ]
+      endPoint Solid {
+        translation 0 -0.165 0.05
+        rotation 1 0 0 1.5707963
+        children [
+          Shape {
+            appearance PBRAppearance {
+              baseColor 0.12 0.12 0.14
+              roughness 0.85
+              metalness 0.05
+            }
+            geometry Cylinder {
+              height 0.028
+              radius 0.05
+            }
+          }
+        ]
+        name "right_wheel"
+        contactMaterial "wheel"
+        boundingObject Cylinder {
+          height 0.028
+          radius 0.05
+        }
+        physics Physics {
+          density -1
+          mass 0.35
+        }
+      }
+    }
+    # 360-degree 2D LiDAR sensor
+    Lidar {
+      translation 0 0 0.24
+      children [
+        Transform {
+          translation 0 0 -0.022
+          children [
+            Shape {
+              appearance PBRAppearance {
+                baseColor 0.12 0.16 0.24
+                roughness 0.25
+                metalness 0.55
+              }
+              geometry Cylinder {
+                height 0.036
+                radius 0.048
+              }
+            }
+          ]
+        }
+        # Glowing green status beacon above LiDAR plane (z_world=0.278)
+        Transform {
+          translation 0 0 0.035
+          children [
+            Shape {
+              appearance PBRAppearance {
+                baseColor 0.10 0.95 0.45
+                emissiveColor 0.05 0.80 0.35
+                roughness 0.2
+                metalness 0.1
+              }
+              geometry Cylinder {
+                height 0.015
+                radius 0.032
+              }
+            }
+          ]
+        }
+      ]
+      name "lidar"
+      horizontalResolution 180
+      fieldOfView 6.2831853
+      verticalFieldOfView 0.04
+      numberOfLayers 1
+      near 0.05
+      minRange 0.22
+      maxRange 6.0
+      noise 0.01
+    }
+    # Front Semantic Recognition Camera
+    Camera {
+      translation 0.12 0 0.28
+      children [
+        Shape {
+          appearance PBRAppearance {
+            baseColor 0.12 0.14 0.18
+            roughness 0.35
+            metalness 0.4
+          }
+          geometry Box {
+            size 0.035 0.068 0.032
+          }
+        }
+      ]
+      name "camera"
+      fieldOfView 1.3962634
+      width 160
+      height 120
+      near 0.05
+      far 8.0
+      recognition Recognition {
+        maxRange 5.5
+        maxObjects 20
+        occlusion 1
+      }
+    }
+    # Built-in Live 2D SLAM Map Display HUD Overlay
+    Display {
+      name "map_display"
+      width 280
+      height 200
+    }
+    # Inertial Unit & Gyro for heading estimation
+    InertialUnit {
+      translation 0 0 0.15
+      name "imu"
+    }
+    Gyro {
+      translation 0 0 0.15
+      name "gyro"
+    }
+    # Emitter & Receiver strictly for session lifecycle & telemetry visualization
+    Emitter {
+      name "sync_emitter"
+      channel 1
+    }
+    Receiver {
+      name "sync_receiver"
+      channel 2
+    }
+  ]
+  name "service_robot"
+  contactMaterial "caster"
+  boundingObject Group {
+    children [
+      Pose {
+        translation 0 0 0.115
+        children [
+          Cylinder {
+            height 0.15
+            radius 0.155
+          }
+        ]
+      }
+      Pose {
+        translation 0.115 0 0.03
+        children [
+          Sphere {
+            radius 0.03
+          }
+        ]
+      }
+      Pose {
+        translation -0.115 0 0.03
+        children [
+          Sphere {
+            radius 0.03
+          }
+        ]
+      }
+    ]
+  }
+  physics Physics {
+    density -1
+    mass 4.5
+    centerOfMass [
+      0 0 0.05
+    ]
+  }
+  controller "service_robot"
+}
+
+# =========================================================
+# SCENARIO SUPERVISOR (Environment Management & Evaluation)
+# =========================================================
+DEF SCENARIO_SUPERVISOR Robot {
+  translation 0 0 5.0
+  children [
+    Emitter {
+      name "sup_emitter"
+      channel 2
+    }
+    Receiver {
+      name "sup_receiver"
+      channel 1
+    }
+  ]
+  name "scenario_supervisor"
+  controller "scenario_supervisor"
+  supervisor TRUE
+}

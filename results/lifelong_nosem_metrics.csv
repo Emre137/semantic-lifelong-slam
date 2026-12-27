@@ -1,0 +1,7 @@
+run_label,mode,semantic_enabled,session_id,session_name,duration_s,total_distance_m,task_success_rate_pct,tasks_correct,tasks_total,map_accuracy_pct,coverage_pct,localization_rmse_m,localization_max_err_m,changes_detected_count,replan_count,active_loc_triggers
+lifelong_nosem,lifelong,False,1,Session 1 - Initial Mapping,151.71,39.587,100.0,2,2,98.76,91.27,0.083,0.561,0,0,0
+lifelong_nosem,lifelong,False,2,Session 2 - Same Environment,107.26,33.823,100.0,4,4,96.92,92.12,0.053,0.1357,4,6,0
+lifelong_nosem,lifelong,False,3,Session 3 - Blocked Passage,105.73,35.796,100.0,3,3,95.83,92.23,0.0965,0.5007,3,2,0
+lifelong_nosem,lifelong,False,4,Session 4 - Relocated Target,103.81,35.353,50.0,1,2,95.68,92.85,0.0695,0.2976,5,1,0
+lifelong_nosem,lifelong,False,5,Session 5 - Missing Target,12.99,3.415,50.0,1,2,95.3,92.92,0.0328,0.0553,3,0,0
+lifelong_nosem,lifelong,False,6,Session 6 - Recurring Environment,131.74,42.241,75.0,3,4,96.0,93.06,0.0603,0.2182,6,2,0

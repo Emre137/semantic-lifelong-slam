@@ -1,0 +1,247 @@
+{
+  "current_session": 3,
+  "next_id": 8,
+  "objects": [
+    {
+      "object_id": "obj_001",
+      "alias": "Landmark_1",
+      "object_type": "landmark",
+      "position": [
+        -3.6935,
+        -0.4078
+      ],
+      "previous_position": null,
+      "color_rgb": [
+        0.65,
+        0.2,
+        0.8
+      ],
+      "size": [
+        0.36,
+        0.36
+      ],
+      "last_observed_session": 1,
+      "confidence": 0.99,
+      "status": "active",
+      "observation_count": 1096,
+      "history": [
+        {
+          "session": 1,
+          "event": "created",
+          "position": [
+            -3.58,
+            -0.4
+          ]
+        }
+      ]
+    },
+    {
+      "object_id": "obj_002",
+      "alias": "Shelf_A",
+      "object_type": "shelf",
+      "position": [
+        -5.81,
+        4.0768
+      ],
+      "previous_position": null,
+      "color_rgb": [
+        0.15,
+        0.45,
+        0.85
+      ],
+      "size": [
+        1.215,
+        1.202
+      ],
+      "last_observed_session": 2,
+      "confidence": 0.8712,
+      "status": "active",
+      "observation_count": 772,
+      "history": [
+        {
+          "session": 1,
+          "event": "created",
+          "position": [
+            -5.942,
+            4.045
+          ]
+        }
+      ]
+    },
+    {
+      "object_id": "obj_003",
+      "alias": "Target_Crate",
+      "object_type": "target_crate",
+      "position": [
+        -5.472,
+        3.0352
+      ],
+      "previous_position": null,
+      "color_rgb": [
+        0.95,
+        0.78,
+        0.1
+      ],
+      "size": [
+        0.879,
+        0.937
+      ],
+      "last_observed_session": 2,
+      "confidence": 0.8276,
+      "status": "unverified",
+      "observation_count": 429,
+      "history": [
+        {
+          "session": 1,
+          "event": "created",
+          "position": [
+            -5.907,
+            2.565
+          ]
+        },
+        {
+          "session": 3,
+          "event": "status_unverified",
+          "confidence": 0.828
+        }
+      ]
+    },
+    {
+      "object_id": "obj_004",
+      "alias": "Landmark_4",
+      "object_type": "landmark",
+      "position": [
+        3.6666,
+        -2.1786
+      ],
+      "previous_position": null,
+      "color_rgb": [
+        0.65,
+        0.2,
+        0.8
+      ],
+      "size": [
+        0.36,
+        0.36
+      ],
+      "last_observed_session": 1,
+      "confidence": 0.99,
+      "status": "active",
+      "observation_count": 934,
+      "history": [
+        {
+          "session": 1,
+          "event": "created",
+          "position": [
+            3.524,
+            -0.55
+          ]
+        }
+      ]
+    },
+    {
+      "object_id": "obj_005",
+      "alias": "Service_Station",
+      "object_type": "service_station",
+      "position": [
+        0.543,
+        4.165
+      ],
+      "previous_position": null,
+      "color_rgb": [
+        0.12,
+        0.75,
+        0.82
+      ],
+      "size": [
+        1.81,
+        1.685
+      ],
+      "last_observed_session": 3,
+      "confidence": 0.99,
+      "status": "active",
+      "observation_count": 1086,
+      "history": [
+        {
+          "session": 1,
+          "event": "created",
+          "position": [
+            -0.362,
+            4.152
+          ]
+        }
+      ]
+    },
+    {
+      "object_id": "obj_006",
+      "alias": "Shelf_B",
+      "object_type": "shelf",
+      "position": [
+        5.5425,
+        4.1225
+      ],
+      "previous_position": null,
+      "color_rgb": [
+        0.17,
+        0.47,
+        0.83
+      ],
+      "size": [
+        1.28,
+        0.763
+      ],
+      "last_observed_session": 2,
+      "confidence": 0.4792,
+      "status": "unverified",
+      "observation_count": 568,
+      "history": [
+        {
+          "session": 1,
+          "event": "created",
+          "position": [
+            5.43,
+            4.049
+          ]
+        },
+        {
+          "session": 3,
+          "event": "status_unverified",
+          "confidence": 0.479
+        }
+      ]
+    },
+    {
+      "object_id": "obj_007",
+      "alias": "Shelf_C",
+      "object_type": "shelf",
+      "position": [
+        3.1301,
+        3.6485
+      ],
+      "previous_position": null,
+      "color_rgb": [
+        0.18,
+        0.72,
+        0.35
+      ],
+      "size": [
+        1.303,
+        1.556
+      ],
+      "last_observed_session": 2,
+      "confidence": 0.8712,
+      "status": "active",
+      "observation_count": 457,
+      "history": [
+        {
+          "session": 1,
+          "event": "created",
+          "position": [
+            3.14,
+            3.866
+          ]
+        }
+      ]
+    }
+  ]
+}

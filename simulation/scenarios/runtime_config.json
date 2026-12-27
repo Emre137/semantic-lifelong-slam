@@ -1,0 +1,19 @@
+{
+  "manual_control": true,
+  "auto_launch_panel": true,
+  "mode": "lifelong",
+  "semantic_enabled": true,
+  "sessions_to_run": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+  ],
+  "run_label": "lifelong_semantic",
+  "save_map_snapshots": true,
+  "interactive_plot": false,
+  "auto_quit_webots": false,
+  "max_session_sim_seconds": 360.0
+}

@@ -1,0 +1,237 @@
+{
+  "current_session": 2,
+  "next_id": 8,
+  "objects": [
+    {
+      "object_id": "obj_001",
+      "alias": "Landmark_1",
+      "object_type": "landmark",
+      "position": [
+        -3.7053,
+        -0.4181
+      ],
+      "previous_position": null,
+      "color_rgb": [
+        0.65,
+        0.2,
+        0.8
+      ],
+      "size": [
+        0.36,
+        0.36
+      ],
+      "last_observed_session": 2,
+      "confidence": 0.99,
+      "status": "active",
+      "observation_count": 1191,
+      "history": [
+        {
+          "session": 2,
+          "event": "created",
+          "position": [
+            -3.58,
+            -0.4
+          ]
+        }
+      ]
+    },
+    {
+      "object_id": "obj_002",
+      "alias": "Shelf_A",
+      "object_type": "shelf",
+      "position": [
+        -5.9189,
+        3.8768
+      ],
+      "previous_position": null,
+      "color_rgb": [
+        0.15,
+        0.45,
+        0.85
+      ],
+      "size": [
+        1.169,
+        1.32
+      ],
+      "last_observed_session": 2,
+      "confidence": 0.99,
+      "status": "active",
+      "observation_count": 546,
+      "history": [
+        {
+          "session": 2,
+          "event": "created",
+          "position": [
+            -5.934,
+            4.048
+          ]
+        }
+      ]
+    },
+    {
+      "object_id": "obj_003",
+      "alias": "Target_Crate",
+      "object_type": "target_crate",
+      "position": [
+        -5.4424,
+        2.8448
+      ],
+      "previous_position": null,
+      "color_rgb": [
+        0.95,
+        0.78,
+        0.1
+      ],
+      "size": [
+        0.901,
+        0.966
+      ],
+      "last_observed_session": 2,
+      "confidence": 0.99,
+      "status": "active",
+      "observation_count": 371,
+      "history": [
+        {
+          "session": 2,
+          "event": "created",
+          "position": [
+            -5.899,
+            2.569
+          ]
+        }
+      ]
+    },
+    {
+      "object_id": "obj_004",
+      "alias": "Landmark_4",
+      "object_type": "landmark",
+      "position": [
+        3.7467,
+        -2.1375
+      ],
+      "previous_position": null,
+      "color_rgb": [
+        0.65,
+        0.2,
+        0.8
+      ],
+      "size": [
+        0.36,
+        0.36
+      ],
+      "last_observed_session": 2,
+      "confidence": 0.99,
+      "status": "active",
+      "observation_count": 932,
+      "history": [
+        {
+          "session": 2,
+          "event": "created",
+          "position": [
+            3.528,
+            -0.419
+          ]
+        }
+      ]
+    },
+    {
+      "object_id": "obj_005",
+      "alias": "Service_Station",
+      "object_type": "service_station",
+      "position": [
+        0.2829,
+        4.3503
+      ],
+      "previous_position": null,
+      "color_rgb": [
+        0.12,
+        0.75,
+        0.82
+      ],
+      "size": [
+        1.483,
+        1.273
+      ],
+      "last_observed_session": 2,
+      "confidence": 0.99,
+      "status": "active",
+      "observation_count": 536,
+      "history": [
+        {
+          "session": 2,
+          "event": "created",
+          "position": [
+            -0.351,
+            4.187
+          ]
+        }
+      ]
+    },
+    {
+      "object_id": "obj_006",
+      "alias": "Shelf_B",
+      "object_type": "shelf",
+      "position": [
+        5.2674,
+        4.3617
+      ],
+      "previous_position": null,
+      "color_rgb": [
+        0.17,
+        0.47,
+        0.83
+      ],
+      "size": [
+        1.361,
+        0.981
+      ],
+      "last_observed_session": 2,
+      "confidence": 0.99,
+      "status": "active",
+      "observation_count": 562,
+      "history": [
+        {
+          "session": 2,
+          "event": "created",
+          "position": [
+            5.477,
+            4.275
+          ]
+        }
+      ]
+    },
+    {
+      "object_id": "obj_007",
+      "alias": "Shelf_C",
+      "object_type": "shelf",
+      "position": [
+        2.9657,
+        3.8118
+      ],
+      "previous_position": null,
+      "color_rgb": [
+        0.18,
+        0.72,
+        0.35
+      ],
+      "size": [
+        1.221,
+        1.411
+      ],
+      "last_observed_session": 2,
+      "confidence": 0.99,
+      "status": "active",
+      "observation_count": 375,
+      "history": [
+        {
+          "session": 2,
+          "event": "created",
+          "position": [
+            3.137,
+            4.108
+          ]
+        }
+      ]
+    }
+  ]
+}

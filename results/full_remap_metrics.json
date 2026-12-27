@@ -1,0 +1,952 @@
+{
+  "run_label": "full_remap",
+  "mode": "full_remap",
+  "semantic_enabled": true,
+  "sessions": [
+    {
+      "run_label": "full_remap",
+      "mode": "full_remap",
+      "semantic_enabled": true,
+      "session_id": 1,
+      "session_name": "Session 1 - Initial Mapping",
+      "duration_s": 150.34,
+      "total_distance_m": 39.374,
+      "task_success_rate_pct": 100.0,
+      "tasks_correct": 2,
+      "tasks_total": 2,
+      "map_accuracy_pct": 98.59,
+      "coverage_pct": 91.24,
+      "localization_rmse_m": 0.0543,
+      "localization_max_err_m": 0.1683,
+      "changes_detected_count": 0,
+      "changes_detected": [],
+      "association_stats": {
+        "total_attempts": 3538,
+        "successful_matches": 3440,
+        "ambiguous_rejections": 0,
+        "low_score_rejections": 98
+      },
+      "scan_matches": 659,
+      "landmark_corrections": 131,
+      "active_loc_triggers": 0,
+      "replan_count": 0,
+      "task_results": [
+        {
+          "task_id": "S1_T1",
+          "task_type": "explore",
+          "target_alias": null,
+          "status": "SUCCESS",
+          "detail": "Explored building (7 semantic objects mapped).",
+          "duration_s": 150.18,
+          "distance_m": 39.37,
+          "replans": 0
+        },
+        {
+          "task_id": "S1_T2",
+          "task_type": "return_home",
+          "target_alias": "Start_Dock",
+          "status": "SUCCESS",
+          "detail": "Return home navigation ended with REACHED.",
+          "duration_s": 0.06,
+          "distance_m": 0.0,
+          "replans": 0
+        }
+      ]
+    },
+    {
+      "run_label": "full_remap",
+      "mode": "full_remap",
+      "semantic_enabled": true,
+      "session_id": 2,
+      "session_name": "Session 2 - Same Environment",
+      "duration_s": 248.51,
+      "total_distance_m": 70.418,
+      "task_success_rate_pct": 100.0,
+      "tasks_correct": 4,
+      "tasks_total": 4,
+      "map_accuracy_pct": 97.45,
+      "coverage_pct": 92.57,
+      "localization_rmse_m": 0.0783,
+      "localization_max_err_m": 0.3665,
+      "changes_detected_count": 15,
+      "changes_detected": [
+        {
+          "session": 2,
+          "sim_time": 52.86,
+          "event_type": "NEW_OBSTACLE",
+          "position": [
+            1.283,
+            -0.35
+          ],
+          "detail": "New obstacle detected near (1.28, -0.35)."
+        },
+        {
+          "session": 2,
+          "sim_time": 59.23,
+          "event_type": "NEW_OBSTACLE",
+          "position": [
+            -2.25,
+            4.35
+          ],
+          "detail": "New obstacle detected near (-2.25, 4.35)."
+        },
+        {
+          "session": 2,
+          "sim_time": 63.46,
+          "event_type": "NEW_OBSTACLE",
+          "position": [
+            -0.983,
+            1.383
+          ],
+          "detail": "New obstacle detected near (-0.98, 1.38)."
+        },
+        {
+          "session": 2,
+          "sim_time": 68.35,
+          "event_type": "NEW_OBSTACLE",
+          "position": [
+            6.75,
+            0.45
+          ],
+          "detail": "New obstacle detected near (6.75, 0.45)."
+        },
+        {
+          "session": 2,
+          "sim_time": 119.39,
+          "event_type": "NEW_OBSTACLE",
+          "position": [
+            2.883,
+            -4.75
+          ],
+          "detail": "New obstacle detected near (2.88, -4.75)."
+        },
+        {
+          "session": 2,
+          "sim_time": 128.58,
+          "event_type": "NEW_OBSTACLE",
+          "position": [
+            0.983,
+            -2.15
+          ],
+          "detail": "New obstacle detected near (0.98, -2.15)."
+        },
+        {
+          "session": 2,
+          "sim_time": 130.4,
+          "event_type": "NEW_OBSTACLE",
+          "position": [
+            -2.95,
+            -4.75
+          ],
+          "detail": "New obstacle detected near (-2.95, -4.75)."
+        },
+        {
+          "session": 2,
+          "sim_time": 131.17,
+          "event_type": "NEW_OBSTACLE",
+          "position": [
+            -1.65,
+            -2.15
+          ],
+          "detail": "New obstacle detected near (-1.65, -2.15)."
+        },
+        {
+          "session": 2,
+          "sim_time": 138.3,
+          "event_type": "NEW_OBSTACLE",
+          "position": [
+            -5.783,
+            -4.85
+          ],
+          "detail": "New obstacle detected near (-5.78, -4.85)."
+        },
+        {
+          "session": 2,
+          "sim_time": 148.38,
+          "event_type": "NEW_OBSTACLE",
+          "position": [
+            -3.45,
+            -1.017
+          ],
+          "detail": "New obstacle detected near (-3.45, -1.02)."
+        },
+        {
+          "session": 2,
+          "sim_time": 169.34,
+          "event_type": "NEW_OBSTACLE",
+          "position": [
+            -5.35,
+            3.85
+          ],
+          "detail": "New obstacle detected near (-5.35, 3.85)."
+        },
+        {
+          "session": 2,
+          "sim_time": 169.82,
+          "event_type": "NEW_OBSTACLE",
+          "position": [
+            -3.383,
+            1.35
+          ],
+          "detail": "New obstacle detected near (-3.38, 1.35)."
+        },
+        {
+          "session": 2,
+          "sim_time": 197.76,
+          "event_type": "NEW_OBSTACLE",
+          "position": [
+            1.283,
+            1.35
+          ],
+          "detail": "New obstacle detected near (1.28, 1.35)."
+        },
+        {
+          "session": 2,
+          "sim_time": 201.09,
+          "event_type": "NEW_OBSTACLE",
+          "position": [
+            3.017,
+            1.35
+          ],
+          "detail": "New obstacle detected near (3.02, 1.35)."
+        },
+        {
+          "session": 2,
+          "sim_time": 207.23,
+          "event_type": "NEW_OBSTACLE",
+          "position": [
+            5.75,
+            3.95
+          ],
+          "detail": "New obstacle detected near (5.75, 3.95)."
+        }
+      ],
+      "association_stats": {
+        "total_attempts": 4601,
+        "successful_matches": 4503,
+        "ambiguous_rejections": 0,
+        "low_score_rejections": 98
+      },
+      "scan_matches": 1043,
+      "landmark_corrections": 212,
+      "active_loc_triggers": 0,
+      "replan_count": 3,
+      "task_results": [
+        {
+          "task_id": "S2_REMAP",
+          "task_type": "explore",
+          "target_alias": null,
+          "status": "SUCCESS",
+          "detail": "Explored building (7 semantic objects mapped).",
+          "duration_s": 151.65,
+          "distance_m": 39.46,
+          "replans": 0
+        },
+        {
+          "task_id": "S2_T1",
+          "task_type": "goto_semantic",
+          "target_alias": "Shelf_A",
+          "status": "SUCCESS",
+          "detail": "Shelf_A reached and visually confirmed.",
+          "duration_s": 9.57,
+          "distance_m": 2.93,
+          "replans": 0
+        },
+        {
+          "task_id": "S2_T2",
+          "task_type": "goto_semantic",
+          "target_alias": "Service_Station",
+          "status": "SUCCESS",
+          "detail": "Service_Station reached and visually confirmed.",
+          "duration_s": 26.82,
+          "distance_m": 8.3,
+          "replans": 1
+        },
+        {
+          "task_id": "S2_T3",
+          "task_type": "goto_semantic",
+          "target_alias": "Shelf_B",
+          "status": "SUCCESS",
+          "detail": "Shelf_B reached and visually confirmed.",
+          "duration_s": 25.66,
+          "distance_m": 7.97,
+          "replans": 2
+        },
+        {
+          "task_id": "S2_T4",
+          "task_type": "return_home",
+          "target_alias": "Start_Dock",
+          "status": "SUCCESS",
+          "detail": "Return home navigation ended with REACHED.",
+          "duration_s": 34.72,
+          "distance_m": 11.76,
+          "replans": 0
+        }
+      ]
+    },
+    {
+      "run_label": "full_remap",
+      "mode": "full_remap",
+      "semantic_enabled": true,
+      "session_id": 3,
+      "session_name": "Session 3 - Blocked Passage",
+      "duration_s": 310.21,
+      "total_distance_m": 94.243,
+      "task_success_rate_pct": 66.7,
+      "tasks_correct": 2,
+      "tasks_total": 3,
+      "map_accuracy_pct": 97.88,
+      "coverage_pct": 84.56,
+      "localization_rmse_m": 0.1308,
+      "localization_max_err_m": 0.722,
+      "changes_detected_count": 15,
+      "changes_detected": [
+        {
+          "session": 3,
+          "sim_time": 8.74,
+          "event_type": "NEW_OBSTACLE",
+          "position": [
+            -3.083,
+            1.417
+          ],
+          "detail": "New obstacle detected near (-3.08, 1.42)."
+        },
+        {
+          "session": 3,
+          "sim_time": 21.66,
+          "event_type": "NEW_OBSTACLE",
+          "position": [
+            -0.15,
+            3.85
+          ],
+          "detail": "New obstacle detected near (-0.15, 3.85)."
+        },
+        {
+          "session": 3,
+          "sim_time": 31.58,
+          "event_type": "NEW_OBSTACLE",
+          "position": [
+            -1.3,
+            1.35
+          ],
+          "detail": "New obstacle detected near (-1.30, 1.35)."
+        },
+        {
+          "session": 3,
+          "sim_time": 43.01,
+          "event_type": "NEW_OBSTACLE",
+          "position": [
+            -6.85,
+            0.05
+          ],
+          "detail": "New obstacle detected near (-6.85, 0.05)."
+        },
+        {
+          "session": 3,
+          "sim_time": 64.67,
+          "event_type": "NEW_OBSTACLE",
+          "position": [
+            0.25,
+            -0.45
+          ],
+          "detail": "New obstacle detected near (0.25, -0.45)."
+        },
+        {
+          "session": 3,
+          "sim_time": 68.96,
+          "event_type": "NEW_OBSTACLE",
+          "position": [
+            1.25,
+            4.75
+          ],
+          "detail": "New obstacle detected near (1.25, 4.75)."
+        },
+        {
+          "session": 3,
+          "sim_time": 83.62,
+          "event_type": "NEW_OBSTACLE",
+          "position": [
+            -2.8,
+            -0.35
+          ],
+          "detail": "New obstacle detected near (-2.80, -0.35)."
+        },
+        {
+          "session": 3,
+          "sim_time": 85.15,
+          "event_type": "DOOR_CLOSED",
+          "position": [
+            -4.65,
+            1.5
+          ],
+          "detail": "Door_A detected closed."
+        },
+        {
+          "session": 3,
+          "sim_time": 118.78,
+          "event_type": "NEW_OBSTACLE",
+          "position": [
+            2.95,
+            -2.25
+          ],
+          "detail": "New obstacle detected near (2.95, -2.25)."
+        },
+        {
+          "session": 3,
+          "sim_time": 142.05,
+          "event_type": "NEW_OBSTACLE",
+          "position": [
+            5.383,
+            3.75
+          ],
+          "detail": "New obstacle detected near (5.38, 3.75)."
+        },
+        {
+          "session": 3,
+          "sim_time": 193.79,
+          "event_type": "NEW_OBSTACLE",
+          "position": [
+            -5.617,
+            -4.85
+          ],
+          "detail": "New obstacle detected near (-5.62, -4.85)."
+        },
+        {
+          "session": 3,
+          "sim_time": 197.7,
+          "event_type": "NEW_OBSTACLE",
+          "position": [
+            -4.083,
+            -4.85
+          ],
+          "detail": "New obstacle detected near (-4.08, -4.85)."
+        },
+        {
+          "session": 3,
+          "sim_time": 219.46,
+          "event_type": "NEW_OBSTACLE",
+          "position": [
+            -2.517,
+            -2.25
+          ],
+          "detail": "New obstacle detected near (-2.52, -2.25)."
+        },
+        {
+          "session": 3,
+          "sim_time": 232.32,
+          "event_type": "NEW_OBSTACLE",
+          "position": [
+            1.083,
+            -2.25
+          ],
+          "detail": "New obstacle detected near (1.08, -2.25)."
+        },
+        {
+          "session": 3,
+          "sim_time": 262.18,
+          "event_type": "NEW_OBSTACLE",
+          "position": [
+            6.017,
+            1.65
+          ],
+          "detail": "New obstacle detected near (6.02, 1.65)."
+        }
+      ],
+      "association_stats": {
+        "total_attempts": 4287,
+        "successful_matches": 3891,
+        "ambiguous_rejections": 0,
+        "low_score_rejections": 396
+      },
+      "scan_matches": 1265,
+      "landmark_corrections": 272,
+      "active_loc_triggers": 0,
+      "replan_count": 15,
+      "task_results": [
+        {
+          "task_id": "S3_REMAP",
+          "task_type": "explore",
+          "target_alias": null,
+          "status": "SUCCESS",
+          "detail": "Explored building (5 semantic objects mapped).",
+          "duration_s": 206.27,
+          "distance_m": 59.34,
+          "replans": 14
+        },
+        {
+          "task_id": "S3_T1",
+          "task_type": "goto_semantic",
+          "target_alias": "Shelf_B",
+          "status": "SUCCESS",
+          "detail": "Shelf_B reached and visually confirmed.",
+          "duration_s": 51.71,
+          "distance_m": 17.25,
+          "replans": 1
+        },
+        {
+          "task_id": "S3_T2",
+          "task_type": "verify_target",
+          "target_alias": "Target_Crate",
+          "status": "TARGET_NOT_FOUND",
+          "detail": "Target_Crate not observed in environment during current mapping.",
+          "duration_s": 0.0,
+          "distance_m": 0.0,
+          "replans": 0
+        },
+        {
+          "task_id": "S3_T3",
+          "task_type": "return_home",
+          "target_alias": "Start_Dock",
+          "status": "SUCCESS",
+          "detail": "Return home navigation ended with REACHED.",
+          "duration_s": 52.13,
+          "distance_m": 17.65,
+          "replans": 0
+        }
+      ]
+    },
+    {
+      "run_label": "full_remap",
+      "mode": "full_remap",
+      "semantic_enabled": true,
+      "session_id": 4,
+      "session_name": "Session 4 - Relocated Target",
+      "duration_s": 210.27,
+      "total_distance_m": 59.071,
+      "task_success_rate_pct": 100.0,
+      "tasks_correct": 2,
+      "tasks_total": 2,
+      "map_accuracy_pct": 97.92,
+      "coverage_pct": 91.4,
+      "localization_rmse_m": 0.1089,
+      "localization_max_err_m": 0.7138,
+      "changes_detected_count": 4,
+      "changes_detected": [
+        {
+          "session": 4,
+          "sim_time": 19.55,
+          "event_type": "NEW_OBSTACLE",
+          "position": [
+            -2.45,
+            2.95
+          ],
+          "detail": "New obstacle detected near (-2.45, 2.95)."
+        },
+        {
+          "session": 4,
+          "sim_time": 29.28,
+          "event_type": "NEW_OBSTACLE",
+          "position": [
+            -6.85,
+            -0.117
+          ],
+          "detail": "New obstacle detected near (-6.85, -0.12)."
+        },
+        {
+          "session": 4,
+          "sim_time": 50.24,
+          "event_type": "NEW_OBSTACLE",
+          "position": [
+            1.383,
+            1.65
+          ],
+          "detail": "New obstacle detected near (1.38, 1.65)."
+        },
+        {
+          "session": 4,
+          "sim_time": 118.56,
+          "event_type": "NEW_OBSTACLE",
+          "position": [
+            6.625,
+            1.3
+          ],
+          "detail": "New obstacle detected near (6.62, 1.30)."
+        }
+      ],
+      "association_stats": {
+        "total_attempts": 4516,
+        "successful_matches": 4210,
+        "ambiguous_rejections": 0,
+        "low_score_rejections": 306
+      },
+      "scan_matches": 894,
+      "landmark_corrections": 165,
+      "active_loc_triggers": 0,
+      "replan_count": 8,
+      "task_results": [
+        {
+          "task_id": "S4_REMAP",
+          "task_type": "explore",
+          "target_alias": null,
+          "status": "SUCCESS",
+          "detail": "Explored building (7 semantic objects mapped).",
+          "duration_s": 191.58,
+          "distance_m": 53.38,
+          "replans": 8
+        },
+        {
+          "task_id": "S4_T1",
+          "task_type": "goto_semantic",
+          "target_alias": "Shelf_C",
+          "status": "SUCCESS",
+          "detail": "Shelf_C reached and visually confirmed.",
+          "duration_s": 9.6,
+          "distance_m": 3.0,
+          "replans": 0
+        },
+        {
+          "task_id": "S4_T2",
+          "task_type": "return_home",
+          "target_alias": "Start_Dock",
+          "status": "SUCCESS",
+          "detail": "Return home navigation ended with REACHED.",
+          "duration_s": 8.99,
+          "distance_m": 2.69,
+          "replans": 0
+        }
+      ]
+    },
+    {
+      "run_label": "full_remap",
+      "mode": "full_remap",
+      "semantic_enabled": true,
+      "session_id": 5,
+      "session_name": "Session 5 - Missing Target",
+      "duration_s": 201.86,
+      "total_distance_m": 56.438,
+      "task_success_rate_pct": 100.0,
+      "tasks_correct": 2,
+      "tasks_total": 2,
+      "map_accuracy_pct": 91.23,
+      "coverage_pct": 84.16,
+      "localization_rmse_m": 0.9368,
+      "localization_max_err_m": 1.7446,
+      "changes_detected_count": 8,
+      "changes_detected": [
+        {
+          "session": 5,
+          "sim_time": 0.74,
+          "event_type": "NEW_OBSTACLE",
+          "position": [
+            -3.183,
+            1.45
+          ],
+          "detail": "New obstacle detected near (-3.18, 1.45)."
+        },
+        {
+          "session": 5,
+          "sim_time": 62.72,
+          "event_type": "NEW_OBSTACLE",
+          "position": [
+            2.15,
+            2.95
+          ],
+          "detail": "New obstacle detected near (2.15, 2.95)."
+        },
+        {
+          "session": 5,
+          "sim_time": 76.67,
+          "event_type": "NEW_OBSTACLE",
+          "position": [
+            -6.283,
+            1.35
+          ],
+          "detail": "New obstacle detected near (-6.28, 1.35)."
+        },
+        {
+          "session": 5,
+          "sim_time": 134.21,
+          "event_type": "DOOR_CLOSED",
+          "position": [
+            4.65,
+            1.5
+          ],
+          "detail": "Door_B detected closed."
+        },
+        {
+          "session": 5,
+          "sim_time": 138.08,
+          "event_type": "NEW_OBSTACLE",
+          "position": [
+            3.117,
+            4.85
+          ],
+          "detail": "New obstacle detected near (3.12, 4.85)."
+        },
+        {
+          "session": 5,
+          "sim_time": 158.98,
+          "event_type": "NEW_OBSTACLE",
+          "position": [
+            2.05,
+            -1.017
+          ],
+          "detail": "New obstacle detected near (2.05, -1.02)."
+        },
+        {
+          "session": 5,
+          "sim_time": 167.33,
+          "event_type": "NEW_OBSTACLE",
+          "position": [
+            1.55,
+            -2.25
+          ],
+          "detail": "New obstacle detected near (1.55, -2.25)."
+        },
+        {
+          "session": 5,
+          "sim_time": 199.17,
+          "event_type": "NEW_OBSTACLE",
+          "position": [
+            -5.53,
+            -4.85
+          ],
+          "detail": "New obstacle detected near (-5.53, -4.85)."
+        }
+      ],
+      "association_stats": {
+        "total_attempts": 3899,
+        "successful_matches": 3596,
+        "ambiguous_rejections": 0,
+        "low_score_rejections": 303
+      },
+      "scan_matches": 861,
+      "landmark_corrections": 70,
+      "active_loc_triggers": 0,
+      "replan_count": 10,
+      "task_results": [
+        {
+          "task_id": "S5_REMAP",
+          "task_type": "explore",
+          "target_alias": null,
+          "status": "SUCCESS",
+          "detail": "Explored building (6 semantic objects mapped).",
+          "duration_s": 201.7,
+          "distance_m": 56.44,
+          "replans": 10
+        },
+        {
+          "task_id": "S5_T1",
+          "task_type": "verify_target",
+          "target_alias": "Target_Crate",
+          "status": "TARGET_NOT_FOUND",
+          "detail": "Target_Crate not observed in environment during current mapping.",
+          "duration_s": 0.0,
+          "distance_m": 0.0,
+          "replans": 0
+        },
+        {
+          "task_id": "S5_T2",
+          "task_type": "return_home",
+          "target_alias": "Start_Dock",
+          "status": "SUCCESS",
+          "detail": "Return home navigation ended with REACHED.",
+          "duration_s": 0.06,
+          "distance_m": 0.0,
+          "replans": 0
+        }
+      ]
+    },
+    {
+      "run_label": "full_remap",
+      "mode": "full_remap",
+      "semantic_enabled": true,
+      "session_id": 6,
+      "session_name": "Session 6 - Recurring Environment",
+      "duration_s": 250.82,
+      "total_distance_m": 70.779,
+      "task_success_rate_pct": 100.0,
+      "tasks_correct": 4,
+      "tasks_total": 4,
+      "map_accuracy_pct": 97.88,
+      "coverage_pct": 92.11,
+      "localization_rmse_m": 0.0931,
+      "localization_max_err_m": 0.5149,
+      "changes_detected_count": 12,
+      "changes_detected": [
+        {
+          "session": 6,
+          "sim_time": 25.44,
+          "event_type": "NEW_OBSTACLE",
+          "position": [
+            -5.617,
+            1.75
+          ],
+          "detail": "New obstacle detected near (-5.62, 1.75)."
+        },
+        {
+          "session": 6,
+          "sim_time": 27.49,
+          "event_type": "NEW_OBSTACLE",
+          "position": [
+            -6.85,
+            0.317
+          ],
+          "detail": "New obstacle detected near (-6.85, 0.32)."
+        },
+        {
+          "session": 6,
+          "sim_time": 33.98,
+          "event_type": "NEW_OBSTACLE",
+          "position": [
+            -2.083,
+            1.35
+          ],
+          "detail": "New obstacle detected near (-2.08, 1.35)."
+        },
+        {
+          "session": 6,
+          "sim_time": 51.26,
+          "event_type": "NEW_OBSTACLE",
+          "position": [
+            0.05,
+            3.75
+          ],
+          "detail": "New obstacle detected near (0.05, 3.75)."
+        },
+        {
+          "session": 6,
+          "sim_time": 103.62,
+          "event_type": "NEW_OBSTACLE",
+          "position": [
+            3.45,
+            -1.717
+          ],
+          "detail": "New obstacle detected near (3.45, -1.72)."
+        },
+        {
+          "session": 6,
+          "sim_time": 148.61,
+          "event_type": "NEW_OBSTACLE",
+          "position": [
+            -2.717,
+            -4.85
+          ],
+          "detail": "New obstacle detected near (-2.72, -4.85)."
+        },
+        {
+          "session": 6,
+          "sim_time": 194.05,
+          "event_type": "NEW_OBSTACLE",
+          "position": [
+            1.95,
+            -0.45
+          ],
+          "detail": "New obstacle detected near (1.95, -0.45)."
+        },
+        {
+          "session": 6,
+          "sim_time": 219.01,
+          "event_type": "NEW_OBSTACLE",
+          "position": [
+            3.817,
+            1.517
+          ],
+          "detail": "New obstacle detected near (3.82, 1.52)."
+        },
+        {
+          "session": 6,
+          "sim_time": 222.46,
+          "event_type": "NEW_OBSTACLE",
+          "position": [
+            6.85,
+            2.45
+          ],
+          "detail": "New obstacle detected near (6.85, 2.45)."
+        },
+        {
+          "session": 6,
+          "sim_time": 228.35,
+          "event_type": "NEW_OBSTACLE",
+          "position": [
+            1.75,
+            1.25
+          ],
+          "detail": "New obstacle detected near (1.75, 1.25)."
+        },
+        {
+          "session": 6,
+          "sim_time": 240.96,
+          "event_type": "NEW_OBSTACLE",
+          "position": [
+            -3.617,
+            1.25
+          ],
+          "detail": "New obstacle detected near (-3.62, 1.25)."
+        },
+        {
+          "session": 6,
+          "sim_time": 243.14,
+          "event_type": "NEW_OBSTACLE",
+          "position": [
+            -1.617,
+            -0.45
+          ],
+          "detail": "New obstacle detected near (-1.62, -0.45)."
+        }
+      ],
+      "association_stats": {
+        "total_attempts": 4466,
+        "successful_matches": 4298,
+        "ambiguous_rejections": 0,
+        "low_score_rejections": 168
+      },
+      "scan_matches": 1054,
+      "landmark_corrections": 198,
+      "active_loc_triggers": 0,
+      "replan_count": 5,
+      "task_results": [
+        {
+          "task_id": "S6_REMAP",
+          "task_type": "explore",
+          "target_alias": null,
+          "status": "SUCCESS",
+          "detail": "Explored building (7 semantic objects mapped).",
+          "duration_s": 151.01,
+          "distance_m": 39.34,
+          "replans": 0
+        },
+        {
+          "task_id": "S6_T1",
+          "task_type": "goto_semantic",
+          "target_alias": "Shelf_C",
+          "status": "SUCCESS",
+          "detail": "Shelf_C reached and visually confirmed.",
+          "duration_s": 9.82,
+          "distance_m": 3.06,
+          "replans": 0
+        },
+        {
+          "task_id": "S6_T2",
+          "task_type": "goto_semantic",
+          "target_alias": "Service_Station",
+          "status": "SUCCESS",
+          "detail": "Service_Station reached and visually confirmed.",
+          "duration_s": 25.18,
+          "distance_m": 7.55,
+          "replans": 2
+        },
+        {
+          "task_id": "S6_T3",
+          "task_type": "goto_semantic",
+          "target_alias": "Shelf_B",
+          "status": "SUCCESS",
+          "detail": "Shelf_B reached and visually confirmed.",
+          "duration_s": 27.87,
+          "distance_m": 8.42,
+          "replans": 2
+        },
+        {
+          "task_id": "S6_T4",
+          "task_type": "return_home",
+          "target_alias": "Start_Dock",
+          "status": "SUCCESS",
+          "detail": "Return home navigation ended with REACHED.",
+          "duration_s": 36.83,
+          "distance_m": 12.39,
+          "replans": 1
+        }
+      ]
+    }
+  ]
+}

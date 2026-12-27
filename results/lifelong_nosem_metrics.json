@@ -1,0 +1,572 @@
+{
+  "run_label": "lifelong_nosem",
+  "mode": "lifelong",
+  "semantic_enabled": false,
+  "sessions": [
+    {
+      "run_label": "lifelong_nosem",
+      "mode": "lifelong",
+      "semantic_enabled": false,
+      "session_id": 1,
+      "session_name": "Session 1 - Initial Mapping",
+      "duration_s": 151.71,
+      "total_distance_m": 39.587,
+      "task_success_rate_pct": 100.0,
+      "tasks_correct": 2,
+      "tasks_total": 2,
+      "map_accuracy_pct": 98.76,
+      "coverage_pct": 91.27,
+      "localization_rmse_m": 0.083,
+      "localization_max_err_m": 0.561,
+      "changes_detected_count": 0,
+      "changes_detected": [],
+      "association_stats": {
+        "total_attempts": 0,
+        "successful_matches": 0,
+        "ambiguous_rejections": 0,
+        "low_score_rejections": 0
+      },
+      "scan_matches": 666,
+      "landmark_corrections": 117,
+      "active_loc_triggers": 0,
+      "replan_count": 0,
+      "task_results": [
+        {
+          "task_id": "S1_T1",
+          "task_type": "explore",
+          "target_alias": null,
+          "status": "SUCCESS",
+          "detail": "Explored building (0 semantic objects mapped).",
+          "duration_s": 151.55,
+          "distance_m": 39.59,
+          "replans": 0
+        },
+        {
+          "task_id": "S1_T2",
+          "task_type": "return_home",
+          "target_alias": "Start_Dock",
+          "status": "SUCCESS",
+          "detail": "Return home navigation ended with REACHED.",
+          "duration_s": 0.06,
+          "distance_m": 0.0,
+          "replans": 0
+        }
+      ]
+    },
+    {
+      "run_label": "lifelong_nosem",
+      "mode": "lifelong",
+      "semantic_enabled": false,
+      "session_id": 2,
+      "session_name": "Session 2 - Same Environment",
+      "duration_s": 107.26,
+      "total_distance_m": 33.823,
+      "task_success_rate_pct": 100.0,
+      "tasks_correct": 4,
+      "tasks_total": 4,
+      "map_accuracy_pct": 96.92,
+      "coverage_pct": 92.12,
+      "localization_rmse_m": 0.053,
+      "localization_max_err_m": 0.1357,
+      "changes_detected_count": 4,
+      "changes_detected": [
+        {
+          "session": 2,
+          "sim_time": 0.86,
+          "event_type": "NEW_OBSTACLE",
+          "position": [
+            -6.25,
+            1.45
+          ],
+          "detail": "New obstacle detected near (-6.25, 1.45)."
+        },
+        {
+          "session": 2,
+          "sim_time": 12.9,
+          "event_type": "NEW_OBSTACLE",
+          "position": [
+            -5.917,
+            3.75
+          ],
+          "detail": "New obstacle detected near (-5.92, 3.75)."
+        },
+        {
+          "session": 2,
+          "sim_time": 46.34,
+          "event_type": "NEW_OBSTACLE",
+          "position": [
+            0.183,
+            3.85
+          ],
+          "detail": "New obstacle detected near (0.18, 3.85)."
+        },
+        {
+          "session": 2,
+          "sim_time": 74.02,
+          "event_type": "NEW_OBSTACLE",
+          "position": [
+            6.883,
+            1.85
+          ],
+          "detail": "New obstacle detected near (6.88, 1.85)."
+        }
+      ],
+      "association_stats": {
+        "total_attempts": 0,
+        "successful_matches": 0,
+        "ambiguous_rejections": 0,
+        "low_score_rejections": 0
+      },
+      "scan_matches": 418,
+      "landmark_corrections": 81,
+      "active_loc_triggers": 0,
+      "replan_count": 6,
+      "task_results": [
+        {
+          "task_id": "S2_T1",
+          "task_type": "goto_semantic",
+          "target_alias": "Shelf_A",
+          "status": "SUCCESS",
+          "detail": "Shelf_A reached and visually confirmed.",
+          "duration_s": 13.38,
+          "distance_m": 3.46,
+          "replans": 4
+        },
+        {
+          "task_id": "S2_T2",
+          "task_type": "goto_semantic",
+          "target_alias": "Service_Station",
+          "status": "SUCCESS",
+          "detail": "Service_Station reached and visually confirmed.",
+          "duration_s": 31.2,
+          "distance_m": 9.47,
+          "replans": 2
+        },
+        {
+          "task_id": "S2_T3",
+          "task_type": "goto_semantic",
+          "target_alias": "Shelf_B",
+          "status": "SUCCESS",
+          "detail": "Shelf_B reached and visually confirmed.",
+          "duration_s": 27.68,
+          "distance_m": 9.05,
+          "replans": 0
+        },
+        {
+          "task_id": "S2_T4",
+          "task_type": "return_home",
+          "target_alias": "Start_Dock",
+          "status": "SUCCESS",
+          "detail": "Return home navigation ended with REACHED.",
+          "duration_s": 34.91,
+          "distance_m": 11.84,
+          "replans": 0
+        }
+      ]
+    },
+    {
+      "run_label": "lifelong_nosem",
+      "mode": "lifelong",
+      "semantic_enabled": false,
+      "session_id": 3,
+      "session_name": "Session 3 - Blocked Passage",
+      "duration_s": 105.73,
+      "total_distance_m": 35.796,
+      "task_success_rate_pct": 100.0,
+      "tasks_correct": 3,
+      "tasks_total": 3,
+      "map_accuracy_pct": 95.83,
+      "coverage_pct": 92.23,
+      "localization_rmse_m": 0.0965,
+      "localization_max_err_m": 0.5007,
+      "changes_detected_count": 3,
+      "changes_detected": [
+        {
+          "session": 3,
+          "sim_time": 0.13,
+          "event_type": "NEW_OBSTACLE",
+          "position": [
+            -6.1,
+            1.45
+          ],
+          "detail": "New obstacle detected near (-6.10, 1.45)."
+        },
+        {
+          "session": 3,
+          "sim_time": 56.06,
+          "event_type": "NEW_OBSTACLE",
+          "position": [
+            5.35,
+            4.95
+          ],
+          "detail": "New obstacle detected near (5.35, 4.95)."
+        },
+        {
+          "session": 3,
+          "sim_time": 56.22,
+          "event_type": "NEW_OBSTACLE",
+          "position": [
+            6.13,
+            1.65
+          ],
+          "detail": "New obstacle detected near (6.13, 1.65)."
+        }
+      ],
+      "association_stats": {
+        "total_attempts": 0,
+        "successful_matches": 0,
+        "ambiguous_rejections": 0,
+        "low_score_rejections": 0
+      },
+      "scan_matches": 412,
+      "landmark_corrections": 136,
+      "active_loc_triggers": 0,
+      "replan_count": 2,
+      "task_results": [
+        {
+          "task_id": "S3_T1",
+          "task_type": "goto_semantic",
+          "target_alias": "Shelf_B",
+          "status": "SUCCESS",
+          "detail": "Shelf_B reached and visually confirmed.",
+          "duration_s": 55.39,
+          "distance_m": 18.41,
+          "replans": 2
+        },
+        {
+          "task_id": "S3_T2",
+          "task_type": "verify_target",
+          "target_alias": "Target_Crate",
+          "status": "PATH_BLOCKED",
+          "detail": "Target area is inaccessible and unobserved; target NOT marked missing.",
+          "duration_s": 32.0,
+          "distance_m": 11.01,
+          "replans": 0
+        },
+        {
+          "task_id": "S3_T3",
+          "task_type": "return_home",
+          "target_alias": "Start_Dock",
+          "status": "SUCCESS",
+          "detail": "Return home navigation ended with REACHED.",
+          "duration_s": 18.24,
+          "distance_m": 6.37,
+          "replans": 0
+        }
+      ]
+    },
+    {
+      "run_label": "lifelong_nosem",
+      "mode": "lifelong",
+      "semantic_enabled": false,
+      "session_id": 4,
+      "session_name": "Session 4 - Relocated Target",
+      "duration_s": 103.81,
+      "total_distance_m": 35.353,
+      "task_success_rate_pct": 50.0,
+      "tasks_correct": 1,
+      "tasks_total": 2,
+      "map_accuracy_pct": 95.68,
+      "coverage_pct": 92.85,
+      "localization_rmse_m": 0.0695,
+      "localization_max_err_m": 0.2976,
+      "changes_detected_count": 5,
+      "changes_detected": [
+        {
+          "session": 4,
+          "sim_time": 0.13,
+          "event_type": "NEW_OBSTACLE",
+          "position": [
+            -6.1,
+            1.45
+          ],
+          "detail": "New obstacle detected near (-6.10, 1.45)."
+        },
+        {
+          "session": 4,
+          "sim_time": 2.69,
+          "event_type": "NEW_OBSTACLE",
+          "position": [
+            1.15,
+            0.35
+          ],
+          "detail": "New obstacle detected near (1.15, 0.35)."
+        },
+        {
+          "session": 4,
+          "sim_time": 38.59,
+          "event_type": "NEW_OBSTACLE",
+          "position": [
+            5.55,
+            3.9
+          ],
+          "detail": "New obstacle detected near (5.55, 3.90)."
+        },
+        {
+          "session": 4,
+          "sim_time": 42.34,
+          "event_type": "NEW_OBSTACLE",
+          "position": [
+            6.95,
+            1.275
+          ],
+          "detail": "New obstacle detected near (6.95, 1.28)."
+        },
+        {
+          "session": 4,
+          "sim_time": 53.47,
+          "event_type": "TARGET_MISSING",
+          "position": [
+            3.11,
+            4.057
+          ],
+          "detail": "Shelf_C not present at previous position (3.11, 4.06)."
+        }
+      ],
+      "association_stats": {
+        "total_attempts": 0,
+        "successful_matches": 0,
+        "ambiguous_rejections": 0,
+        "low_score_rejections": 0
+      },
+      "scan_matches": 405,
+      "landmark_corrections": 137,
+      "active_loc_triggers": 0,
+      "replan_count": 1,
+      "task_results": [
+        {
+          "task_id": "S4_T1",
+          "task_type": "goto_semantic",
+          "target_alias": "Shelf_C",
+          "status": "TARGET_UNVERIFIED",
+          "detail": "Old position empty, but semantic re-identification is disabled.",
+          "duration_s": 53.38,
+          "distance_m": 18.04,
+          "replans": 1
+        },
+        {
+          "task_id": "S4_T2",
+          "task_type": "return_home",
+          "target_alias": "Start_Dock",
+          "status": "SUCCESS",
+          "detail": "Return home navigation ended with REACHED.",
+          "duration_s": 50.34,
+          "distance_m": 17.31,
+          "replans": 0
+        }
+      ]
+    },
+    {
+      "run_label": "lifelong_nosem",
+      "mode": "lifelong",
+      "semantic_enabled": false,
+      "session_id": 5,
+      "session_name": "Session 5 - Missing Target",
+      "duration_s": 12.99,
+      "total_distance_m": 3.415,
+      "task_success_rate_pct": 50.0,
+      "tasks_correct": 1,
+      "tasks_total": 2,
+      "map_accuracy_pct": 95.3,
+      "coverage_pct": 92.92,
+      "localization_rmse_m": 0.0328,
+      "localization_max_err_m": 0.0553,
+      "changes_detected_count": 3,
+      "changes_detected": [
+        {
+          "session": 5,
+          "sim_time": 0.13,
+          "event_type": "NEW_OBSTACLE",
+          "position": [
+            -6.1,
+            1.45
+          ],
+          "detail": "New obstacle detected near (-6.10, 1.45)."
+        },
+        {
+          "session": 5,
+          "sim_time": 0.13,
+          "event_type": "NEW_OBSTACLE",
+          "position": [
+            -3.225,
+            3.625
+          ],
+          "detail": "New obstacle detected near (-3.22, 3.63)."
+        },
+        {
+          "session": 5,
+          "sim_time": 7.01,
+          "event_type": "TARGET_MISSING",
+          "position": [
+            -5.907,
+            2.565
+          ],
+          "detail": "Target_Crate not present at previous position (-5.91, 2.57)."
+        }
+      ],
+      "association_stats": {
+        "total_attempts": 0,
+        "successful_matches": 0,
+        "ambiguous_rejections": 0,
+        "low_score_rejections": 0
+      },
+      "scan_matches": 50,
+      "landmark_corrections": 9,
+      "active_loc_triggers": 0,
+      "replan_count": 0,
+      "task_results": [
+        {
+          "task_id": "S5_T1",
+          "task_type": "verify_target",
+          "target_alias": "Target_Crate",
+          "status": "TARGET_UNVERIFIED",
+          "detail": "Old position empty, but semantic re-identification is disabled.",
+          "duration_s": 6.91,
+          "distance_m": 1.8,
+          "replans": 0
+        },
+        {
+          "task_id": "S5_T2",
+          "task_type": "return_home",
+          "target_alias": "Start_Dock",
+          "status": "SUCCESS",
+          "detail": "Return home navigation ended with REACHED.",
+          "duration_s": 5.98,
+          "distance_m": 1.62,
+          "replans": 0
+        }
+      ]
+    },
+    {
+      "run_label": "lifelong_nosem",
+      "mode": "lifelong",
+      "semantic_enabled": false,
+      "session_id": 6,
+      "session_name": "Session 6 - Recurring Environment",
+      "duration_s": 131.74,
+      "total_distance_m": 42.241,
+      "task_success_rate_pct": 75.0,
+      "tasks_correct": 3,
+      "tasks_total": 4,
+      "map_accuracy_pct": 96.0,
+      "coverage_pct": 93.06,
+      "localization_rmse_m": 0.0603,
+      "localization_max_err_m": 0.2182,
+      "changes_detected_count": 6,
+      "changes_detected": [
+        {
+          "session": 6,
+          "sim_time": 0.13,
+          "event_type": "NEW_OBSTACLE",
+          "position": [
+            -6.1,
+            1.45
+          ],
+          "detail": "New obstacle detected near (-6.10, 1.45)."
+        },
+        {
+          "session": 6,
+          "sim_time": 0.13,
+          "event_type": "NEW_OBSTACLE",
+          "position": [
+            -3.483,
+            3.733
+          ],
+          "detail": "New obstacle detected near (-3.48, 3.73)."
+        },
+        {
+          "session": 6,
+          "sim_time": 8.83,
+          "event_type": "NEW_OBSTACLE",
+          "position": [
+            -1.817,
+            -0.25
+          ],
+          "detail": "New obstacle detected near (-1.82, -0.25)."
+        },
+        {
+          "session": 6,
+          "sim_time": 35.9,
+          "event_type": "TARGET_MISSING",
+          "position": [
+            3.11,
+            4.057
+          ],
+          "detail": "Shelf_C not present at previous position (3.11, 4.06)."
+        },
+        {
+          "session": 6,
+          "sim_time": 37.41,
+          "event_type": "NEW_OBSTACLE",
+          "position": [
+            6.25,
+            1.75
+          ],
+          "detail": "New obstacle detected near (6.25, 1.75)."
+        },
+        {
+          "session": 6,
+          "sim_time": 63.49,
+          "event_type": "NEW_OBSTACLE",
+          "position": [
+            -0.283,
+            3.85
+          ],
+          "detail": "New obstacle detected near (-0.28, 3.85)."
+        }
+      ],
+      "association_stats": {
+        "total_attempts": 0,
+        "successful_matches": 0,
+        "ambiguous_rejections": 0,
+        "low_score_rejections": 0
+      },
+      "scan_matches": 514,
+      "landmark_corrections": 109,
+      "active_loc_triggers": 0,
+      "replan_count": 2,
+      "task_results": [
+        {
+          "task_id": "S6_T1",
+          "task_type": "goto_semantic",
+          "target_alias": "Shelf_C",
+          "status": "TARGET_UNVERIFIED",
+          "detail": "Old position empty, but semantic re-identification is disabled.",
+          "duration_s": 35.81,
+          "distance_m": 11.74,
+          "replans": 1
+        },
+        {
+          "task_id": "S6_T2",
+          "task_type": "goto_semantic",
+          "target_alias": "Service_Station",
+          "status": "SUCCESS",
+          "detail": "Service_Station reached and visually confirmed.",
+          "duration_s": 28.45,
+          "distance_m": 8.8,
+          "replans": 0
+        },
+        {
+          "task_id": "S6_T3",
+          "task_type": "goto_semantic",
+          "target_alias": "Shelf_B",
+          "status": "SUCCESS",
+          "detail": "Shelf_B reached and visually confirmed.",
+          "duration_s": 20.29,
+          "distance_m": 6.44,
+          "replans": 0
+        },
+        {
+          "task_id": "S6_T4",
+          "task_type": "return_home",
+          "target_alias": "Start_Dock",
+          "status": "SUCCESS",
+          "detail": "Return home navigation ended with REACHED.",
+          "duration_s": 35.71,
+          "distance_m": 12.03,
+          "replans": 1
+        }
+      ]
+    }
+  ]
+}

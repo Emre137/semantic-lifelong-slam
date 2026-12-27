@@ -1,0 +1,229 @@
+{
+  "building": {
+    "x_min": -7.0,
+    "x_max": 7.0,
+    "y_min": -5.0,
+    "y_max": 5.0,
+    "resolution": 0.10,
+    "start_pose": [-5.6, 0.45, 0.0],
+    "zones": {
+      "start_area": {"center": [-5.6, 0.45], "bounds": [-6.9, -4.0, -0.4, 1.4]},
+      "main_corridor": {"center": [0.0, 0.50], "bounds": [-4.0, 4.0, -0.4, 1.4]},
+      "alt_corridor": {"center": [0.0, -3.55], "bounds": [-4.0, 4.0, -4.9, -2.2]},
+      "depo_a": {"center": [-4.65, 3.25], "bounds": [-6.9, -2.35, 1.6, 4.9]},
+      "service_office": {"center": [0.0, 3.25], "bounds": [-2.25, 2.25, 1.6, 4.9]},
+      "depo_b": {"center": [4.65, 3.25], "bounds": [2.35, 6.9, 1.6, 4.9]}
+    },
+    "landmarks": [
+      {"id": "LM_1", "position": [-3.58, -0.40]},
+      {"id": "LM_2", "position": [3.58, -0.40]},
+      {"id": "LM_3", "position": [-3.58, -2.20]},
+      {"id": "LM_4", "position": [3.58, -2.20]}
+    ],
+    "exploration_waypoints": [
+      [-4.65, 0.50],
+      [-4.65, 2.85],
+      [-4.65, 0.50],
+      [0.0, 0.50],
+      [0.0, 2.85],
+      [0.0, 0.50],
+      [4.65, 0.50],
+      [4.65, 2.85],
+      [4.65, 0.50],
+      [4.95, -3.55],
+      [0.0, -3.55],
+      [-4.95, -3.55],
+      [-5.6, 0.45]
+    ],
+    "search_zones": [
+      {"name": "depo_a", "waypoint": [-4.65, 2.85], "approach": [-4.65, 0.60]},
+      {"name": "service_office", "waypoint": [0.0, 2.85], "approach": [0.0, 0.60]},
+      {"name": "depo_b", "waypoint": [4.65, 2.85], "approach": [4.65, 0.60]},
+      {"name": "alt_corridor", "waypoint": [0.0, -3.55], "approach": [-4.95, -3.55]}
+    ]
+  },
+  "default_environment": {
+    "DOOR_A": {"state": "open", "translation": [-6.15, 1.66, 0.425]},
+    "DOOR_SVC": {"state": "open", "translation": [-1.52, 1.66, 0.425]},
+    "DOOR_B": {"state": "open", "translation": [6.15, 1.66, 0.425]},
+    "TEMP_OBSTACLE_MAIN": {"state": "removed", "translation": [0.0, 0.0, -3.0]},
+    "TEMP_OBSTACLE_ALT": {"state": "removed", "translation": [0.0, -1.0, -3.0]},
+    "SHELF_A": {"state": "present", "translation": [-5.6, 4.1, 0.36]},
+    "SHELF_B": {"state": "present", "translation": [5.6, 4.1, 0.36]},
+    "SHELF_C": {"state": "present", "translation": [3.4, 4.1, 0.36]},
+    "SERVICE_STATION": {"state": "present", "translation": [0.0, 4.15, 0.325]},
+    "TARGET_CRATE": {"state": "present", "translation": [-5.7, 2.65, 0.24]}
+  },
+  "sessions": {
+    "1": {
+      "name": "Session 1 - Initial Mapping",
+      "title_tr": "Oturum 1 – İlk Haritalama",
+      "description": "Ilk haritalama: Robot binayi kesfeder, 3 katmanli haritayi olusturur ve kaydeder.",
+      "objective_tr": "Robot tüm binayı ilk kez keşfeder; kalıcı duvarları (Statik), rafları (Dinamik) ve nesne etiketlerini (Semantik) ayırarak 3 katmanlı haritayı kaydeder.",
+      "changes_summary_tr": "Başlangıç düzeni: Tüm kapılar açık, geçici engel yok, tüm raflar ve hedef kasa ilk konumlarında.",
+      "environment_overrides": {},
+      "tasks": [
+        {"id": "S1_T1", "type": "explore", "description": "Binayi kesfet ve ilk 3 katmanli haritayi olustur"},
+        {"id": "S1_T2", "type": "return_home", "description": "Baslangic noktasina don"}
+      ]
+    },
+    "2": {
+      "name": "Session 2 - Same Environment",
+      "title_tr": "Oturum 2 – Aynı Ortam (Harita Yeniden Kullanımı)",
+      "description": "Ayni ortam: Robot onceki haritayi yukler, tam kesif yapmadan semantik gorevleri yerine getirir.",
+      "objective_tr": "Robot önceki oturumun haritasını yükleyerek tam keşif yapmadan doğrudan Raf A, Servis Noktası ve Raf B hedeflerine gider.",
+      "changes_summary_tr": "Ortam değişikliği YOK (Oturum 1 ile birebir aynı). Robotun yanlış değişim (NEW_OBSTACLE) üretmeden haritadan yararlanması test edilir.",
+      "environment_overrides": {},
+      "tasks": [
+        {
+          "id": "S2_T1",
+          "type": "goto_semantic",
+          "target_alias": "Shelf_A",
+          "object_type": "shelf",
+          "color_rgb": [0.15, 0.45, 0.85],
+          "size": [0.90, 0.45],
+          "description": "Depo A'daki Raf A'ya git"
+        },
+        {
+          "id": "S2_T2",
+          "type": "goto_semantic",
+          "target_alias": "Service_Station",
+          "object_type": "service_station",
+          "color_rgb": [0.12, 0.75, 0.82],
+          "size": [1.00, 0.50],
+          "description": "Servis noktasina ulas"
+        },
+        {
+          "id": "S2_T3",
+          "type": "goto_semantic",
+          "target_alias": "Shelf_B",
+          "object_type": "shelf",
+          "color_rgb": [0.17, 0.47, 0.83],
+          "size": [0.90, 0.45],
+          "description": "Depo B'deki Raf B'ye git"
+        },
+        {"id": "S2_T4", "type": "return_home", "description": "Baslangic noktasina don"}
+      ]
+    },
+    "3": {
+      "name": "Session 3 - Blocked Passage",
+      "title_tr": "Oturum 3 – Kapalı Geçiş ve Erişilemez Hedef",
+      "description": "Kapali gecis: Ana koridor gecici engelle kapatilir (alternatif rota), Depo A kapisi kapatilir (erisilemez hedef).",
+      "objective_tr": "Engellenen ana koridoru algılayıp alternatif koridordan yeni A* rotası oluşturmak; kapısı kapalı Depo A'daki hedefi kayıp ilan etmeden PATH_BLOCKED olarak ayırmak.",
+      "changes_summary_tr": "• Ana Koridor (x=1.4) geçici kırmızı-beyaz bariyerle kapatıldı.\n• Depo A kapısı (DOOR_A) kapatıldı (içerideki Target_Crate erişilemez).",
+      "environment_overrides": {
+        "TEMP_OBSTACLE_MAIN": {"state": "blocking", "translation": [1.4, 0.51, 0.275]},
+        "DOOR_A": {"state": "closed", "translation": [-4.65, 1.50, 0.425]}
+      },
+      "tasks": [
+        {
+          "id": "S3_T1",
+          "type": "goto_semantic",
+          "target_alias": "Shelf_B",
+          "object_type": "shelf",
+          "color_rgb": [0.17, 0.47, 0.83],
+          "size": [0.90, 0.45],
+          "description": "Ana koridor kapaliyken alternatif koridordan Depo B'deki Raf B'ye ulas"
+        },
+        {
+          "id": "S3_T2",
+          "type": "verify_target",
+          "target_alias": "Target_Crate",
+          "object_type": "target_crate",
+          "color_rgb": [0.95, 0.78, 0.10],
+          "size": [0.48, 0.48],
+          "description": "Kapisi kapali Depo A'daki hedef nesneyi dogrula (PATH_BLOCKED beklenir)"
+        },
+        {"id": "S3_T3", "type": "return_home", "description": "Baslangic noktasina don"}
+      ]
+    },
+    "4": {
+      "name": "Session 4 - Relocated Target",
+      "title_tr": "Oturum 4 – Taşınan Hedef (Raf C)",
+      "description": "Tasinan hedef: Yesil raf (Shelf_C) Depo B'den Depo A'ya tasinir. Robot eski konumu dogrular, yeni konumu bulur ve haritayi gunceller.",
+      "objective_tr": "Eski hedef konumunu doğrudan boş doğrulayıp kontrollü arama ile taşınan yeşil rafı (Shelf_C) bulmak, ağırlıklı veri eşleştirme ile onaylayıp semantik haritayı güncellemek.",
+      "changes_summary_tr": "• Depo A kapısı (DOOR_A) tekrar açıldı.\n• Ana Koridor bariyeri hâlâ yerinde.\n• Yeşil Raf (Shelf_C) Depo B'den Depo A'ya (-3.2, 3.8) taşındı.",
+      "environment_overrides": {
+        "TEMP_OBSTACLE_MAIN": {"state": "blocking", "translation": [1.4, 0.51, 0.275]},
+        "SHELF_C": {"state": "relocated", "translation": [-3.2, 3.8, 0.36]}
+      },
+      "tasks": [
+        {
+          "id": "S4_T1",
+          "type": "goto_semantic",
+          "target_alias": "Shelf_C",
+          "object_type": "shelf",
+          "color_rgb": [0.18, 0.72, 0.35],
+          "size": [0.85, 0.45],
+          "description": "Tasinan Raf C'yi bul ve semantik haritayi guncelle (TARGET_RELOCATED beklenir)"
+        },
+        {"id": "S4_T2", "type": "return_home", "description": "Baslangic noktasina don"}
+      ]
+    },
+    "5": {
+      "name": "Session 5 - Missing Target",
+      "title_tr": "Oturum 5 – Kayıp Hedef (Target Crate)",
+      "description": "Kayip hedef: Target_Crate ortamdan kaldirilir. Robot eski konumu dogrular, alternatif alanlari tarar ve sonucu kaydeder.",
+      "objective_tr": "Ortamdan tamamen kaldırılan hedef kasayı eski konumunda boş doğrulamak, tüm ulaşılabilir bölgeleri aramak ve bulunamadığında TARGET_NOT_FOUND olarak kaydetmek.",
+      "changes_summary_tr": "• Target_Crate (altın hedef kasa) ortamdan tamamen kaldırıldı.\n• Yeşil Raf (Shelf_C) Oturum 4'teki yeni yerinde (Depo A) duruyor.\n• Ana Koridor bariyeri hâlâ yerinde.",
+      "environment_overrides": {
+        "TEMP_OBSTACLE_MAIN": {"state": "blocking", "translation": [1.4, 0.51, 0.275]},
+        "SHELF_C": {"state": "relocated", "translation": [-3.2, 3.8, 0.36]},
+        "TARGET_CRATE": {"state": "removed", "translation": [20.0, 20.0, -5.0]}
+      },
+      "tasks": [
+        {
+          "id": "S5_T1",
+          "type": "verify_target",
+          "target_alias": "Target_Crate",
+          "object_type": "target_crate",
+          "color_rgb": [0.95, 0.78, 0.10],
+          "size": [0.48, 0.48],
+          "description": "Ortamdan kaldirilan hedef kasayi ara ve durumu kaydet (TARGET_NOT_FOUND beklenir)"
+        },
+        {"id": "S5_T2", "type": "return_home", "description": "Baslangic noktasina don"}
+      ]
+    },
+    "6": {
+      "name": "Session 6 - Recurring Environment",
+      "title_tr": "Oturum 6 – Tekrarlanan Ortam ve Harita Sürekliliği",
+      "description": "Tekrarlanan ortam: Kapilar acilir, ana koridor engeli kaldirilir, Raf C yeni konumunda kullanilir.",
+      "objective_tr": "Önceki oturumda güncellenen Raf C konumuna doğrudan ulaşmak, kaldırılan ana koridor engelini temizleyip kısa rotayı yeniden kullanmak.",
+      "changes_summary_tr": "• Ana Koridor bariyeri kaldırıldı (kısa geçiş tekrar açık!).\n• Target_Crate Depo A'daki yerine geri konuldu.\n• Raf C, Oturum 4'te taşındığı Depo A konumunda kalmaya devam ediyor.",
+      "environment_overrides": {
+        "SHELF_C": {"state": "relocated", "translation": [-3.2, 3.8, 0.36]},
+        "TARGET_CRATE": {"state": "present", "translation": [-5.7, 2.65, 0.24]}
+      },
+      "tasks": [
+        {
+          "id": "S6_T1",
+          "type": "goto_semantic",
+          "target_alias": "Shelf_C",
+          "object_type": "shelf",
+          "color_rgb": [0.18, 0.72, 0.35],
+          "size": [0.85, 0.45],
+          "description": "Onceki oturumda guncellenen Raf C konumuna dogrudan git"
+        },
+        {
+          "id": "S6_T2",
+          "type": "goto_semantic",
+          "target_alias": "Service_Station",
+          "object_type": "service_station",
+          "color_rgb": [0.12, 0.75, 0.82],
+          "size": [1.00, 0.50],
+          "description": "Servis noktasina ulas ve ana koridoru gozlemle"
+        },
+        {
+          "id": "S6_T3",
+          "type": "goto_semantic",
+          "target_alias": "Shelf_B",
+          "object_type": "shelf",
+          "color_rgb": [0.17, 0.47, 0.83],
+          "size": [0.90, 0.45],
+          "description": "Yeniden acilan ana koridordan gecerek Depo B'deki Raf B'ye ulas"
+        },
+        {"id": "S6_T4", "type": "return_home", "description": "Baslangic noktasina don"}
+      ]
+    }
+  }
+}
