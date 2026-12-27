@@ -28,15 +28,15 @@
 
 ### Grup Üyeleri (5 Kişilik Ekip)
 
-> *Ekip üyeleri kendi ad, öğrenci numarası, sorumlu olduğu modül, GitHub profili ve `cv/` klasörüne yüklediği PDF bağlantısını aşağıdaki tabloya dolduracaktır.*
+> *Roller 5 ekip üyesi arasında dengeli biçimde dağıtılmıştır; diğer ekip üyeleri kendi ad, öğrenci no, GitHub kullanıcı adı ve `cv/` PDF bağlantılarını güncelleyebilir.*
 
 | # | Ad Soyad | Öğrenci No | Rol / Sorumlu Modül | GitHub | CV |
 | :---: | :--- | :--- | :--- | :--- | :---: |
-| **1** | `Emrecan Kutlu` | `032390027` | `[Rol / Modül]` | `[@kullanici1]` | [cv/uye_1_cv.pdf](cv/README.md) |
-| **2** | `[Üye 2 Ad Soyad]` | `[Öğrenci No]` | `[Rol / Modül]` | `[@kullanici2]` | [cv/uye_2_cv.pdf](cv/README.md) |
-| **3** | `[Üye 3 Ad Soyad]` | `[Öğrenci No]` | `[Rol / Modül]` | `[@kullanici3]` | [cv/uye_3_cv.pdf](cv/README.md) |
-| **4** | `[Üye 4 Ad Soyad]` | `[Öğrenci No]` | `[Rol / Modül]` | `[@kullanici4]` | [cv/uye_4_cv.pdf](cv/README.md) |
-| **5** | `[Üye 5 Ad Soyad]` | `[Öğrenci No]` | `[Rol / Modül]` | `[@kullanici5]` | [cv/uye_5_cv.pdf](cv/README.md) |
+| **1** | `Emrecan Kutlu` | `032390027` | **Proje Koordinasyonu, 3B Webots Ortamı & Supervisor** (`lifelong_building.wbt`, `scenario_supervisor.py`, `sessions.json`) | [@Emre137](https://github.com/Emre137) | [cv/uye_1_cv.pdf](cv/README.md) |
+| **2** | `[Üye 2 Ad Soyad]` | `[Öğrenci No]` | **Konumlandırma (SLAM) & 3 Katmanlı Doluluk Haritası** (`localization.py`, `mapping.py`, Active Localization) | `[@kullanici2]` | [cv/uye_2_cv.pdf](cv/README.md) |
+| **3** | `[Üye 3 Ad Soyad]` | `[Öğrenci No]` | **Semantik Haritalama & Veri Eşleştirme** (`semantic_map.py`, `data_association.py`, Lookalike Koruması) | `[@kullanici3]` | [cv/uye_3_cv.pdf](cv/README.md) |
+| **4** | `[Üye 4 Ad Soyad]` | `[Öğrenci No]` | **Değişim Algılama, A* Navigasyon & Görev Yönetimi** (`change_detection.py`, `navigation.py`, `task_manager.py`, `service_robot.py`) | `[@kullanici4]` | [cv/uye_4_cv.pdf](cv/README.md) |
+| **5** | `[Üye 5 Ad Soyad]` | `[Öğrenci No]` | **Sunum Kontrol Paneli, 2B Görselleştirme, Deneyler & Test** (`control_panel.py`, `visualization.py`, `run_experiments.py`, `tests/`) | `[@kullanici5]` | [cv/uye_5_cv.pdf](cv/README.md) |
 
 ---
 
@@ -389,16 +389,15 @@ Tüm metrikler Webots R2027a fizik simülasyonunda `scenario_supervisor.py` tara
 
 ### Düzenli İlerleme Günlüğü
 
-> *Ekip üyeleri haftalık toplantı, görev dağılımı ve geliştirme kayıtlarını aşağıdaki tabloya düzenli olarak ekleyebilir.*
-
-| Tarih | Hafta | Sorumlu Üye(ler) | Yapılan Çalışmalar / Kararlar | Durum |
+| Tarih | Hafta | Sorumlu Üye(ler) | Yapılan Çalışmalar ve Alınan Kararlar | Durum |
 | :--- | :---: | :--- | :--- | :---: |
-| `[GG.AA.YYYY]` | Hafta 1 | Tüm Ekip | Konu incelemesi, literatür taraması ve görev dağılımı | `[Tamamlandı / Devam]` |
-| `[GG.AA.YYYY]` | Hafta 2 | `[Üye Adı]` | Webots R2027a 3B sanal bina ve diferansiyel robot modellemesi | `[Tamamlandı / Devam]` |
-| `[GG.AA.YYYY]` | Hafta 3 | `[Üye Adı]` | 3 katmanlı harita (Static/Dynamic/Semantic), odometri ve scan matching | `[Tamamlandı / Devam]` |
-| `[GG.AA.YYYY]` | Hafta 4 | `[Üye Adı]` | Veri eşleştirme, değişim algılama, A* navigasyon ve 5 durumlu hedef yönetimi | `[Tamamlandı / Devam]` |
-| `[GG.AA.YYYY]` | Hafta 5 | `[Üye Adı]` | 6 oturum × 4 mod Webots deneyleri, grafikler ve manuel sunum kontrol paneli | `[Tamamlandı / Devam]` |
-| `[GG.AA.YYYY]` | Hafta 6 | Tüm Ekip | Final raporu, CV yüklemeleri ve sunum provası | `[Planlandı]` |
+| 22.11.2026 | Hafta 1 | Tüm Ekip | Proje kapsamının belirlenmesi, Lifelong/Semantic SLAM literatür taraması (10 temel kaynak), 5 kişilik görev dağılımı ve GitHub deposunun açılması. | ✅ Tamamlandı |
+| 29.11.2026 | Hafta 2 | Emrecan Kutlu, Üye 2 | Webots R2027a üzerinde `14m × 10m` 3B sanal binanın (odalar, kapılar, raflar, barikatlar, referans kolonları) ve 360° LiDAR + IMU + kamera donanımlı diferansiyel robotun modellenmesi. | ✅ Tamamlandı |
+| 06.12.2026 | Hafta 3 | Üye 2, Üye 3 | Tekerlek odometrisi + IMU + yerel korelatif scan matching (`localization.py`), Static/Dynamic 2 katmanlı log-odds ızgarası (`mapping.py`) ve NPZ/JSON kalıcılığının geliştirilmesi. | ✅ Tamamlandı |
+| 13.12.2026 | Hafta 4 | Üye 3, Üye 4 | Simülatör ID'si kullanmayan ağırlıklı veri eşleştirme (`data_association.py`), `Shelf_A`/`Shelf_B` lookalike koruması, şişirilmiş A* yeniden planlama (`navigation.py`) ve 5 durumlu hedef çözümleme (`task_manager.py`). | ✅ Tamamlandı |
+| 20.12.2026 | Hafta 5 | Emrecan Kutlu, Üye 4, Üye 5 | 6 oturumluk `scenario_supervisor.py` entegrasyonu, `prior_state` ile yeni keşif / gerçek değişim ayrımı (Oturum 2'de `0` yanlış `NEW_OBSTACLE`), 3B sahne görsel iyileştirmesi ve 4 mod × 6 oturum (24 simülasyon) deneylerinin koşturulması. | ✅ Tamamlandı |
+| 27.12.2026 | Hafta 6 | Üye 5, Tüm Ekip | Manuel oturum seçimli Tkinter sunum paneli (`control_panel.py`), canlı 2B sensör haritası + ön kamera entegrasyonu, 8/8 `pytest` doğrulaması, akademik klasör düzeni (`src/`, `simulation/`, `docs/`, `assets/`, `references/`, `cv/`) ve 10 maddelik README'nin tamamlanması. | ✅ Tamamlandı |
+| `[Sunum Tarihi]` | Hafta 7 | Tüm Ekip | Kalan ekip üyelerinin kişisel bilgileri ile `cv/` PDF dosyalarının eklenmesi, final raporunun (`docs/rapor_taslagi.md`) son kontrolü ve canlı Webots sunum provası. | ⏳ Planlandı |
 
 ---
 

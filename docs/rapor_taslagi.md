@@ -17,11 +17,11 @@
 
 | # | Ad Soyad | Öğrenci No | Sorumlu Olduğu Modül / Katkı |
 | :---: | :--- | :--- | :--- |
-| 1 | *[Üye 1 Ad Soyad]* | *[Öğrenci No]* | *[Örn: Simülasyon Ortamı ve Supervisor]* |
-| 2 | *[Üye 2 Ad Soyad]* | *[Öğrenci No]* | *[Örn: Localization ve 3 Katmanlı Mapping]* |
-| 3 | *[Üye 3 Ad Soyad]* | *[Öğrenci No]* | *[Örn: Semantic Map ve Data Association]* |
-| 4 | *[Üye 4 Ad Soyad]* | *[Öğrenci No]* | *[Örn: Change Detection, A* Navigasyon ve Görev Yönetimi]* |
-| 5 | *[Üye 5 Ad Soyad]* | *[Öğrenci No]* | *[Örn: Deneyler, Arayüz, Testler ve Dokümantasyon]* |
+| 1 | Emrecan Kutlu | 032390027 | Proje Koordinasyonu, 3B Webots Ortamı & Supervisor (`lifelong_building.wbt`, `scenario_supervisor.py`, `sessions.json`) |
+| 2 | *[Üye 2 Ad Soyad]* | *[Öğrenci No]* | Konumlandırma (SLAM) & 3 Katmanlı Doluluk Haritası (`localization.py`, `mapping.py`, Active Localization) |
+| 3 | *[Üye 3 Ad Soyad]* | *[Öğrenci No]* | Semantik Haritalama & Veri Eşleştirme (`semantic_map.py`, `data_association.py`, Lookalike Koruması) |
+| 4 | *[Üye 4 Ad Soyad]* | *[Öğrenci No]* | Değişim Algılama, A* Navigasyon & Görev Yönetimi (`change_detection.py`, `navigation.py`, `task_manager.py`, `service_robot.py`) |
+| 5 | *[Üye 5 Ad Soyad]* | *[Öğrenci No]* | Sunum Kontrol Paneli, 2B Görselleştirme, Deneyler & Test (`control_panel.py`, `visualization.py`, `run_experiments.py`, `tests/`) |
 
 ---
 
