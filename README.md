@@ -20,7 +20,7 @@
 
 ## 01. Proje Adı, Konu Numarası ve Grup Üyeleri
 
-- **Proje Adı:** Webots – Lifelong Semantic SLAM ve Uyarlanabilir Servis Robotu Navigasyonu
+- **Proje Adı:** Lifelong Semantic SLAM ve Uyarlanabilir Servis Robotu Navigasyonu
 - **Ders:** Bilgisayar Mühendisliği – Robotik
 - **Konu Numarası:** `[Konu Numarası Eklenecek]`
 - **Dönem / Yıl:** `[Dönem / Yıl Eklenecek]`
@@ -32,7 +32,7 @@
 
 | # | Ad Soyad | Öğrenci No | Rol / Sorumlu Modül | GitHub | CV |
 | :---: | :--- | :--- | :--- | :--- | :---: |
-| **1** | `[Üye 1 Ad Soyad]` | `[Öğrenci No]` | `[Rol / Modül]` | `[@kullanici1]` | [cv/uye_1_cv.pdf](cv/README.md) |
+| **1** | `Emrecan Kutlu` | `032390027` | `[Rol / Modül]` | `[@kullanici1]` | [cv/uye_1_cv.pdf](cv/README.md) |
 | **2** | `[Üye 2 Ad Soyad]` | `[Öğrenci No]` | `[Rol / Modül]` | `[@kullanici2]` | [cv/uye_2_cv.pdf](cv/README.md) |
 | **3** | `[Üye 3 Ad Soyad]` | `[Öğrenci No]` | `[Rol / Modül]` | `[@kullanici3]` | [cv/uye_3_cv.pdf](cv/README.md) |
 | **4** | `[Üye 4 Ad Soyad]` | `[Öğrenci No]` | `[Rol / Modül]` | `[@kullanici4]` | [cv/uye_4_cv.pdf](cv/README.md) |
