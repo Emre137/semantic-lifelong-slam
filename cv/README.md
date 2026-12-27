@@ -6,13 +6,13 @@ Bu klasör, 5 kişilik proje ekibinin güncel özgeçmiş (`PDF`) dosyalarını 
 
 Her grup üyesi kendi CV dosyasını PDF formatında bu klasöre aşağıdaki biçimde ekleyebilir ve [`README.md`](../README.md) içindeki **Bölüm 01** tablosuna bağlantısını yazabilir:
 
-| Sıra | Üye | Önerilen Dosya Adı | Durum |
-| :---: | :--- | :--- | :---: |
-| 1 | *[Üye 1 Ad Soyad]* | `uye_1_ad_soyad_cv.pdf` | ⬜ Eklenecek |
-| 2 | *[Üye 2 Ad Soyad]* | `uye_2_ad_soyad_cv.pdf` | ⬜ Eklenecek |
-| 3 | *[Üye 3 Ad Soyad]* | `uye_3_ad_soyad_cv.pdf` | ⬜ Eklenecek |
-| 4 | *[Üye 4 Ad Soyad]* | `uye_4_ad_soyad_cv.pdf` | ⬜ Eklenecek |
-| 5 | *[Üye 5 Ad Soyad]* | `uye_5_ad_soyad_cv.pdf` | ⬜ Eklenecek |
+| Sıra | Üye | Öğrenci No | Önerilen Dosya Adı | Durum |
+| :---: | :--- | :--- | :--- | :---: |
+| 1 | Emrecan Kutlu | 032390027 | `emrecan_kutlu_cv.pdf` | ⬜ Eklenecek |
+| 2 | Mustafa Pektaş | 032390009 | `mustafa_pektas_cv.pdf` | ⬜ Eklenecek |
+| 3 | Efe Tutucu | 032390034 | `efe_tutucu_cv.pdf` | ⬜ Eklenecek |
+| 4 | Shayan Hosseiniazargholenji | 032390145 | `shayan_hosseiniazargholenji_cv.pdf` | ⬜ Eklenecek |
+| 5 | Mehmet Kalbişen | 032390011 | `mehmet_kalbisen_cv.pdf` | ⬜ Eklenecek |
 
 > **Not:** CV dosyalarını yükledikten sonra Git ile depoya göndermeyi unutmayın:
 > ```bash

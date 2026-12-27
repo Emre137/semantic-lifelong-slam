@@ -8,8 +8,8 @@
 
 - **Üniversite / Fakülte / Bölüm:** *[Üniversite / Bilgisayar Mühendisliği Bölümü]*
 - **Ders Adı / Kodu:** *[Robotik Dersi / Ders Kodu]*
-- **Proje Adı:** Webots – Lifelong Semantic SLAM ve Uyarlanabilir Servis Robotu Navigasyonu
-- **Konu Numarası:** *[Konu Numarası]*
+- **Proje Adı:** Lifelong Semantic SLAM ve Uyarlanabilir Servis Robotu Navigasyonu
+- **Konu Numarası:** 15
 - **Öğretim Üyesi:** *[Öğretim Üyesi Adı]*
 - **Teslim Tarihi:** *[GG.AA.YYYY]*
 
@@ -18,10 +18,10 @@
 | # | Ad Soyad | Öğrenci No | Sorumlu Olduğu Modül / Katkı |
 | :---: | :--- | :--- | :--- |
 | 1 | Emrecan Kutlu | 032390027 | Proje Koordinasyonu, 3B Webots Ortamı & Supervisor (`lifelong_building.wbt`, `scenario_supervisor.py`, `sessions.json`) |
-| 2 | *[Üye 2 Ad Soyad]* | *[Öğrenci No]* | Konumlandırma (SLAM) & 3 Katmanlı Doluluk Haritası (`localization.py`, `mapping.py`, Active Localization) |
-| 3 | *[Üye 3 Ad Soyad]* | *[Öğrenci No]* | Semantik Haritalama & Veri Eşleştirme (`semantic_map.py`, `data_association.py`, Lookalike Koruması) |
-| 4 | *[Üye 4 Ad Soyad]* | *[Öğrenci No]* | Değişim Algılama, A* Navigasyon & Görev Yönetimi (`change_detection.py`, `navigation.py`, `task_manager.py`, `service_robot.py`) |
-| 5 | *[Üye 5 Ad Soyad]* | *[Öğrenci No]* | Sunum Kontrol Paneli, 2B Görselleştirme, Deneyler & Test (`control_panel.py`, `visualization.py`, `run_experiments.py`, `tests/`) |
+| 2 | Mustafa Pektaş | 032390009 | Konumlandırma (SLAM) & 3 Katmanlı Doluluk Haritası (`localization.py`, `mapping.py`, Active Localization) |
+| 3 | Efe Tutucu | 032390034 | Semantik Haritalama & Veri Eşleştirme (`semantic_map.py`, `data_association.py`, Lookalike Koruması) |
+| 4 | Shayan Hosseiniazargholenji | 032390145 | Değişim Algılama, A* Navigasyon & Görev Yönetimi (`change_detection.py`, `navigation.py`, `task_manager.py`, `service_robot.py`) |
+| 5 | Mehmet Kalbişen | 032390011 | Sunum Kontrol Paneli, 2B Görselleştirme, Deneyler & Test (`control_panel.py`, `visualization.py`, `run_experiments.py`, `tests/`) |
 
 ---
 
