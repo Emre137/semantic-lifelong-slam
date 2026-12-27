@@ -22,9 +22,8 @@
 
 - **Proje Adı:** Lifelong Semantic SLAM ve Uyarlanabilir Servis Robotu Navigasyonu
 - **Ders:** Bilgisayar Mühendisliği – Robotik
-- **Konu Numarası:** `[Konu Numarası Eklenecek]`
-- **Dönem / Yıl:** `[Dönem / Yıl Eklenecek]`
-- **Ders Sorumlusu:** `[Öğretim Üyesi Adı Eklenecek]`
+- **Konu Numarası:** `15`
+
 
 ### Grup Üyeleri (5 Kişilik Ekip)
 
